@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21T15:54:54Z",
+  "updated": "2026-11-30T07:39:25Z",
   "items": [
     {
       "date": "2026-11-24",
@@ -72,6 +72,19 @@
       "title": "Rangers v Hearts",
       "where": "Ibrox",
       "kickoff": "2.30pm",
+      "open": "11am",
+      "tv": "",
+      "note": "",
+      "status": "confirmed",
+      "link": "",
+      "linkText": ""
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "away",
+      "title": "Kilmarnock v Rangers",
+      "where": "Rugby Park",
+      "kickoff": "5.45pm",
       "open": "11am",
       "tv": "",
       "note": "",
