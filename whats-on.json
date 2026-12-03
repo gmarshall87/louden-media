@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:39:25Z",
+  "updated": "2026-12-03T07:38:38Z",
   "items": [
     {
       "date": "2026-11-24",
@@ -86,6 +86,19 @@
       "where": "Rugby Park",
       "kickoff": "5.45pm",
       "open": "11am",
+      "tv": "",
+      "note": "",
+      "status": "confirmed",
+      "link": "",
+      "linkText": ""
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "home",
+      "title": "Rangers v Dundee",
+      "where": "Ibrox",
+      "kickoff": "7.45pm",
+      "open": "4pm",
       "tv": "",
       "note": "",
       "status": "confirmed",
