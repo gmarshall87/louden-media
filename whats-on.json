@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:38:38Z",
+  "updated": "2026-12-07T07:44:26Z",
   "items": [
     {
       "date": "2026-11-24",
@@ -61,7 +61,7 @@
       "kickoff": "3pm",
       "open": "11am",
       "tv": "Premier Sports",
-      "note": "The Louden bus to Hampden, £9.50 return. Be here for 1pm.",
+      "note": "The Louden bus to Hampden: last few seats, £9.50 return. Be here for 1pm.",
       "status": "confirmed",
       "link": "https://square.link/u/gN02cuXs",
       "linkText": "Book the bus"
@@ -99,6 +99,19 @@
       "where": "Ibrox",
       "kickoff": "7.45pm",
       "open": "4pm",
+      "tv": "",
+      "note": "",
+      "status": "confirmed",
+      "link": "",
+      "linkText": ""
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "home",
+      "title": "Rangers v Celtic",
+      "where": "Ibrox",
+      "kickoff": "12pm",
+      "open": "11am",
       "tv": "",
       "note": "",
       "status": "confirmed",
