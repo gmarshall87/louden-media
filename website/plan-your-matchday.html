@@ -1,0 +1,89 @@
+<style>
+.lpm{font-family:inherit;color:#001B42;max-width:1040px;margin:0 auto;padding:8px 0 24px}
+.lpm *{box-sizing:border-box}
+.lpm-hero{background:#001B42;color:#fff;border-radius:10px;border-top:8px solid #CE2930;padding:40px 24px 36px;text-align:center}
+.lpm-kick{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#A9C1E8;font-weight:700;margin:0 0 10px}
+.lpm-big{font-size:clamp(34px,6.4vw,60px);line-height:1.04;font-weight:800;text-transform:uppercase;margin:0 0 14px;color:#fff}
+.lpm-lead{font-size:clamp(17px,2.3vw,21px);line-height:1.5;max-width:640px;margin:0 auto;color:#fff}
+.lpm-next{display:none;margin:22px auto 0;max-width:640px;background:#fff;color:#001B42;border-radius:8px;padding:14px 18px;text-align:center;text-decoration:none}
+.lpm-next b{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#CE2930;margin-bottom:4px}
+.lpm-next span{display:block;font-size:19px;font-weight:700;line-height:1.3}
+.lpm-next em{display:block;font-style:normal;font-size:16px;margin-top:2px}
+.lpm-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.lpm-card{background:#F7F5F0;border-radius:10px;border-top:5px solid #1B5FAA;padding:24px 22px}
+.lpm-card h3{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:#CE2930;font-weight:700;margin:0 0 10px}
+.lpm-card h4{font-size:24px;line-height:1.2;font-weight:800;margin:0 0 10px;color:#001B42}
+.lpm-card p{font-size:17px;line-height:1.55;margin:0 0 10px;color:#001B42}
+.lpm-card p:last-child{margin-bottom:0}
+.lpm-card ul{list-style:none;margin:0;padding:0}
+.lpm-card li{font-size:17px;line-height:1.45;padding:9px 0;border-top:1px solid rgba(0,27,66,.14);color:#001B42}
+.lpm-card li:first-child{border-top:0;padding-top:0}
+.lpm-card li strong{display:block}
+.lpm-card a{color:#1B5FAA;font-weight:700;text-decoration:underline}
+.lpm-foot{margin-top:22px;background:#001B42;color:#fff;border-radius:10px;padding:26px 22px;text-align:center}
+.lpm-foot p{font-size:18px;line-height:1.5;margin:0 0 14px;color:#fff}
+.lpm-btn{display:inline-block;background:#fff;color:#001B42;font-weight:700;font-size:17px;padding:13px 22px;border-radius:4px;text-decoration:none;margin:4px 6px}
+.lpm-btn.lpm-red{background:#CE2930;color:#fff}
+@media(max-width:720px){.lpm-grid{grid-template-columns:1fr}.lpm-hero{padding:30px 18px 28px}}
+</style>
+<div class="lpm">
+  <div class="lpm-hero">
+    <p class="lpm-kick">Plan your matchday</p>
+    <h2 class="lpm-big">No booking.<br>Just walk in.</h2>
+    <p class="lpm-lead">The Louden is walk-ins only and open to all over 18s. We are open every Saturday and for every Rangers game, home and away.</p>
+    <a class="lpm-next" id="lpm-next" href="/"><b id="lpm-next-k"></b><span id="lpm-next-t"></span><em id="lpm-next-o"></em></a>
+  </div>
+  <div class="lpm-grid">
+    <div class="lpm-card">
+      <h3>When we're open</h3>
+      <ul>
+        <li><strong>Saturdays</strong> Open from 11am</li>
+        <li><strong>Rangers match days</strong> Open from 11am</li>
+        <li><strong>Midweek evening games</strong> We open in the afternoon. The time for each game is on our <a href="/">What's on</a> list.</li>
+      </ul>
+    </div>
+    <div class="lpm-card">
+      <h3>Find us</h3>
+      <h4>111 Copland Road, Ibrox, Glasgow G51 2SL</h4>
+      <p>Directly across from Ibrox Subway Station, and a short walk from Ibrox Stadium.</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=The+Louden+Tavern+111+Copland+Road+Glasgow+G51+2SL" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+    <div class="lpm-card">
+      <h3>Inside</h3>
+      <h4>Bar, Lounge and Beer Garden</h4>
+      <p>Three areas, all walk-in. First come, first served.</p>
+      <p>Pies and roll and sausage go round on match days.</p>
+    </div>
+    <div class="lpm-card">
+      <h3>Good to know</h3>
+      <ul>
+        <li>Over 18s only.</li>
+        <li>No reservations needed for match days or Saturdays.</li>
+        <li>Functions and private events: <a href="/contact-us">get in touch</a>.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="lpm-foot">
+    <p>Got a question before you come? Email <a href="mailto:team@theloudentavern.co.uk" style="color:#fff;text-decoration:underline">team@theloudentavern.co.uk</a></p>
+    <a class="lpm-btn lpm-red" href="/">See what's on</a>
+    <a class="lpm-btn" href="/contact-us">Contact us</a>
+  </div>
+</div>
+<script>
+(function(){
+  var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+  fetch('https://raw.githubusercontent.com/gmarshall87/louden-media/main/whats-on.json',{cache:'no-store'})
+  .then(function(r){return r.json()}).then(function(j){
+    var now=new Date(),t=iso(now),tm=new Date(now);tm.setDate(tm.getDate()+1);var tmr=iso(tm);
+    var items=(j.items||[]).filter(function(i){return i.date>=t&&i.title&&i.open}).sort(function(a,b){return a.date<b.date?-1:1});
+    if(!items.length)return;
+    var n=items[0],p=n.date.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);
+    var when=n.date===t?'Today':n.date===tmr?'Tomorrow':'Next';
+    document.getElementById('lpm-next-k').textContent=when+' at The Louden \u00b7 '+D[d.getDay()]+' '+d.getDate()+' '+M[d.getMonth()];
+    document.getElementById('lpm-next-t').textContent=n.title;
+    document.getElementById('lpm-next-o').textContent='Open from '+n.open;
+    document.getElementById('lpm-next').style.display='block';
+  }).catch(function(){});
+})();
+</script>
