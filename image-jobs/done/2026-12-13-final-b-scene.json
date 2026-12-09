@@ -1,7 +1,15 @@
 {
   "prompt": "Photorealistic photo of exactly this covered beer garden (the attached reference is the real venue) on a December afternoon just before a football match on TV. Same roof, same black walls, same two round pub plaques, same wall-mounted screen, same tall blue poseur tables. The screen shows a generic football pitch from a high wide camera angle, no readable graphics. Late winter light, the roof lights on. Five or six relaxed mature adults, aged 30 to 60, in plain winter jackets in navy, royal blue and red with no badges or logos, standing at two of the tables, chatting, one or two holding an ordinary pint. Plenty of empty tables still visible. Natural, candid, not posed.",
   "mode": "scene",
-  "references": ["refs/beer-garden-empty-2026-10.jpg"],
+  "references": [
+    "refs/beer-garden-empty-2026-10.jpg"
+  ],
   "output": "generated/2026-12-13-final-b-beer-garden-scene-ai.jpg",
-  "aspect_ratio": "4:5"
+  "aspect_ratio": "4:5",
+  "result": {
+    "status": "ok",
+    "model": "gemini-3.1-flash-image-preview",
+    "output": "generated/2026-12-13-final-b-beer-garden-scene-ai.jpg",
+    "url": "https://raw.githubusercontent.com/gmarshall87/louden-media/main/generated/2026-12-13-final-b-beer-garden-scene-ai.jpg"
+  }
 }
