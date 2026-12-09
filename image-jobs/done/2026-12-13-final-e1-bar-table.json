@@ -1,7 +1,16 @@
 {
   "prompt": "Make a new version of the second attached image (keep its exact illustration style, palette, grain and the bar behind), faithful to the real pub in the first attached photo. Changes: raise the viewpoint so the round table in the foreground is seen more from above, its top a clear wide oval about twice as wide as it is tall, filling the lower centre of the image. The table stands clearly separate from the bar, with floor visible between the table and the bar counter. The table top is plain flat royal blue with a thin white rim and nothing printed on it. One ordinary pint of lager sits near the right edge of the table top, no glow, no light rays. No people. Keep the top third dark and simple for text.",
   "mode": "illustration",
-  "references": ["matchday/2026-10-31-aberdeen-semi-bar-photo.jpg", "generated/2026-12-13-final-d2-bar-poster-ai.jpg"],
+  "references": [
+    "matchday/2026-10-31-aberdeen-semi-bar-photo.jpg",
+    "generated/2026-12-13-final-d2-bar-poster-ai.jpg"
+  ],
   "output": "generated/2026-12-13-final-e1-bar-table-ai.jpg",
-  "aspect_ratio": "4:5"
+  "aspect_ratio": "4:5",
+  "result": {
+    "status": "ok",
+    "model": "gemini-3.1-flash-image-preview",
+    "output": "generated/2026-12-13-final-e1-bar-table-ai.jpg",
+    "url": "https://raw.githubusercontent.com/gmarshall87/louden-media/main/generated/2026-12-13-final-e1-bar-table-ai.jpg"
+  }
 }
