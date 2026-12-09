@@ -1,7 +1,15 @@
 {
   "prompt": "Mid-century travel-poster style illustration of the pub interior in the attached reference, completely empty with no people. Foreground: a round royal blue pub table with a single pint of lager on it. Behind it: the long bar with red bar top and chrome taps (no brand names), royal blue walls and ceiling, red ceiling panels with white coving, a grid of small framed blue-and-white flags on the back wall, a glowing TV screen. Warm evening light from the pendant lights. Bold simplified shapes, limited palette of navy, royal blue, red, cream and white, gentle grain texture. Keep the top third of the image dark and simple for text.",
   "mode": "illustration",
-  "references": ["matchday/2026-10-31-aberdeen-semi-bar-photo.jpg"],
+  "references": [
+    "matchday/2026-10-31-aberdeen-semi-bar-photo.jpg"
+  ],
   "output": "generated/2026-12-13-final-d2-bar-poster-ai.jpg",
-  "aspect_ratio": "4:5"
+  "aspect_ratio": "4:5",
+  "result": {
+    "status": "ok",
+    "model": "gemini-3.1-flash-image-preview",
+    "output": "generated/2026-12-13-final-d2-bar-poster-ai.jpg",
+    "url": "https://raw.githubusercontent.com/gmarshall87/louden-media/main/generated/2026-12-13-final-d2-bar-poster-ai.jpg"
+  }
 }

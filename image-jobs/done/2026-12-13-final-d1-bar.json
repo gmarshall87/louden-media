@@ -1,7 +1,15 @@
 {
   "prompt": "Screen-print style poster illustration of the pub interior in the attached reference, drawn completely empty with no people at all. Keep its real features: deep royal blue walls and ceiling, red ceiling panels edged with white coving, round sphere pendant lights, a long bar with a red bar top and a row of chrome beer taps (taps plain, no brand names), a wall of small framed blue-and-white flags in a grid, framed football shirts on the walls shown as simple blue shapes with no badges, a TV screen glowing softly. Bold flat shapes, limited palette of deep navy, royal blue, red, white and warm cream, subtle paper grain. Calm, inviting, before opening. View along the bar into the room. Darker, simpler shapes in the top third of the image so text can sit on it.",
   "mode": "illustration",
-  "references": ["matchday/2026-10-31-aberdeen-semi-bar-photo.jpg"],
+  "references": [
+    "matchday/2026-10-31-aberdeen-semi-bar-photo.jpg"
+  ],
   "output": "generated/2026-12-13-final-d1-bar-illustration-ai.jpg",
-  "aspect_ratio": "4:5"
+  "aspect_ratio": "4:5",
+  "result": {
+    "status": "ok",
+    "model": "gemini-3.1-flash-image-preview",
+    "output": "generated/2026-12-13-final-d1-bar-illustration-ai.jpg",
+    "url": "https://raw.githubusercontent.com/gmarshall87/louden-media/main/generated/2026-12-13-final-d1-bar-illustration-ai.jpg"
+  }
 }
