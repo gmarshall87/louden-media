@@ -60,7 +60,25 @@ MODE_RULES = {
     ),
 }
 
+# Estimated cost per generated image in USD (Gemini API paid tier, standard ~1K output).
+# Estimates only: the real figure is on the AI Studio Spend page.
+EST_COST_USD = {"gemini-3.1-flash-image-preview": 0.067, "gemini-2.5-flash-image": 0.039}
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+SPEND_LOG = ROOT / "log" / "gemini-spend.csv"
+
+
+def log_spend(job_name, result):
+    import datetime
+    SPEND_LOG.parent.mkdir(parents=True, exist_ok=True)
+    new = not SPEND_LOG.exists()
+    with SPEND_LOG.open("a") as f:
+        if new:
+            f.write("date_utc,job,model,status,output,est_usd\n")
+        model = result.get("model", "")
+        cost = EST_COST_USD.get(model, 0.0) if result["status"] == "ok" else 0.0
+        f.write(f"{datetime.datetime.utcnow():%Y-%m-%d %H:%M},{job_name},{model},"
+                f"{result['status']},{result.get('output','')},{cost:.3f}\n")
 JOBS = ROOT / "image-jobs"
 DONE = JOBS / "done"
 
@@ -143,6 +161,7 @@ def main():
     failed = 0
     for path in jobs:
         result = run_job(path, key)
+        log_spend(path.name, result)
         print(path.name, "->", result["status"], result.get("model", ""), result.get("errors", ""))
         job = json.loads(path.read_text())
         job["result"] = result

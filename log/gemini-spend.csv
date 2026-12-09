@@ -1,0 +1,8 @@
+date_utc,job,model,status,output,est_usd
+2026-12-09 22:04,2026-12-09-test.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-09-test-pint-ai.jpg,0.067
+2026-12-09 22:19,2026-12-13-final-a-tidy.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-a-beer-garden-tidy-ai.jpg,0.067
+2026-12-09 22:19,2026-12-13-final-b-scene.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-b-beer-garden-scene-ai.jpg,0.067
+2026-12-09 22:19,2026-12-13-final-c-illustration.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-c-beer-garden-illustration-ai.jpg,0.067
+2026-12-09 22:21,2026-12-13-final-b2-scene.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-b2-beer-garden-scene-ai.jpg,0.067
+2026-12-09 22:28,2026-12-13-final-d1-bar.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-d1-bar-illustration-ai.jpg,0.067
+2026-12-09 22:28,2026-12-13-final-d2-bar.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-d2-bar-poster-ai.jpg,0.067

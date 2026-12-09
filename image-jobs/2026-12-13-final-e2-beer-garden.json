@@ -1,0 +1,7 @@
+{
+  "prompt": "Make a new version of the second attached image (keep its exact screen-print illustration style, palette and grain), faithful to the real beer garden in the first attached photo. Changes: no lampshades anywhere; the lighting is small round recessed downlights in the ceiling as in the photo. Show both round wall plaques fully inside the frame, as plain cream discs with a thin gold rim and nothing on them. Remove the red bins. The wall screen glows a plain soft blue. Keep the tall royal blue poseur tables, the dark slatted roof, black block walls and the low winter sun shadows on the floor. No people. Keep the top 40 percent calm dark navy roof with little detail, for text.",
+  "mode": "illustration",
+  "references": ["refs/beer-garden-empty-2026-10.jpg", "generated/2026-12-13-final-c-beer-garden-illustration-ai.jpg"],
+  "output": "generated/2026-12-13-final-e2-beer-garden-illustration-ai.jpg",
+  "aspect_ratio": "4:5"
+}
