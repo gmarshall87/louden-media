@@ -8,3 +8,4 @@ date_utc,job,model,status,output,est_usd
 2026-12-09 22:28,2026-12-13-final-d2-bar.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-d2-bar-poster-ai.jpg,0.067
 2026-12-09 22:36,2026-12-13-final-e1-bar-table.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-e1-bar-table-ai.jpg,0.067
 2026-12-09 22:36,2026-12-13-final-e2-beer-garden.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-e2-beer-garden-illustration-ai.jpg,0.067
+2026-12-09 22:38,2026-12-13-final-e3-bar-table.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-13-final-e3-bar-table-ai.jpg,0.067
