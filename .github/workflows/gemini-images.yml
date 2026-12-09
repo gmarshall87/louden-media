@@ -1,0 +1,39 @@
+name: Gemini images
+
+# Runs when a job file lands in image-jobs/, or by hand from the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: ["image-jobs/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gemini-images
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Generate images
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/gemini_image.py
+      - name: Save results to the repo
+        if: always()
+        run: |
+          git config user.name "louden-images-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A image-jobs generated
+          git diff --cached --quiet || git commit -m "Gemini images: results"
+          git pull --rebase origin main
+          git push
