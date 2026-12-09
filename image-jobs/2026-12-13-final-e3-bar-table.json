@@ -1,0 +1,7 @@
+{
+  "prompt": "Recreate the attached illustration exactly, same style, palette, grain, composition and bar, with one change: the pint of lager stands right at the far right-hand edge of the round table top, at the rim, so the middle of the table top is completely clear and plain royal blue. No glow, no people, nothing printed on the table.",
+  "mode": "illustration",
+  "references": ["generated/2026-12-13-final-e1-bar-table-ai.jpg"],
+  "output": "generated/2026-12-13-final-e3-bar-table-ai.jpg",
+  "aspect_ratio": "4:5"
+}
