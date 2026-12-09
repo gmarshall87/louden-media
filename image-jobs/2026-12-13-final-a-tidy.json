@@ -1,0 +1,7 @@
+{
+  "prompt": "Tidy this real photo of The Louden's covered beer garden for a social media post: balance the harsh low sun and deep shadows so the space reads clearly, keep it natural and true to life.",
+  "mode": "edit",
+  "references": ["refs/beer-garden-empty-2026-10.jpg"],
+  "output": "generated/2026-12-13-final-a-beer-garden-tidy-ai.jpg",
+  "aspect_ratio": "4:5"
+}

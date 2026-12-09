@@ -1,0 +1,7 @@
+{
+  "prompt": "Screen-print style poster illustration of a covered pub beer garden like the attached reference: dark slatted roof, black walls, round pub plaques shown as plain circles with no lettering, a glowing wall-mounted TV screen, tall royal blue poseur tables. Bold flat shapes, limited palette of deep navy, royal blue, red and warm cream, subtle paper grain. Winter afternoon mood. No people. Keep the top 45 percent of the image as calm, plain deep navy space with no detail, for text to sit on later.",
+  "mode": "illustration",
+  "references": ["refs/beer-garden-empty-2026-10.jpg"],
+  "output": "generated/2026-12-13-final-c-beer-garden-illustration-ai.jpg",
+  "aspect_ratio": "4:5"
+}

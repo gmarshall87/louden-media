@@ -2,11 +2,20 @@
 
 A job is a JSON file in image-jobs/ such as:
   {
-    "prompt": "Warm photo of a pint of lager on a dark wood bar, no people",
-    "output": "generated/2026-12-10-test.jpg",
+    "prompt": "The same beer garden at dusk on a matchday",
+    "output": "generated/2026-12-10-beer-garden-ai.jpg",   (must contain "ai")
+    "mode": "scene",                (edit | scene | illustration, default scene)
+    "references": ["refs/beer-garden-2026-10.jpg"],  (optional real photos, repo paths)
     "aspect_ratio": "4:5",          (optional: 1:1, 4:5, 9:16, 16:9 ...)
     "model": "gemini-..."           (optional: overrides the default list)
   }
+
+Modes:
+  edit          tidy a real photo (lighting, straighten, remove temporary clutter); nothing added
+  scene         photorealistic scene; when references are given it must stay faithful to them
+  illustration  clearly illustrated / graphic style, not photographic
+
+Rules follow AI-IMAGE-GUIDELINES.md in the repo root.
 
 The finished job is moved to image-jobs/done/ with a result block added,
 so whoever queued it can see what happened. The API key comes from the
@@ -27,21 +36,45 @@ API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateC
 # Tried in order; the first that the account can use wins.
 DEFAULT_MODELS = ["gemini-3.1-flash-image-preview", "gemini-2.5-flash-image"]
 
-# House rules for The Louden, added to every prompt.
+# House rules for The Louden (see AI-IMAGE-GUIDELINES.md), added to every prompt.
 HOUSE_RULES = (
-    " Style rules: no green colours anywhere in the image. No recognisable real people, "
-    "no faces in focus, no football players, no crowds of supporters, no club crests or "
-    "logos, and no text or lettering in the image unless the prompt asks for it."
+    " Rules: no green anywhere in the image. No football players, football kits, club crests, "
+    "brand logos, pump clips or broadcaster logos. No text or lettering unless the prompt asks "
+    "for it. Any people shown must clearly be mature adults aged 30 or over, not recognisable "
+    "real people, relaxed and sober, never drunk or rowdy, and only a few of them. Drinks, if "
+    "shown, are ordinary single drinks, nothing excessive."
 )
+MODE_RULES = {
+    "edit": (
+        " This is an edit of the attached real photo. Keep everything in it exactly as it is: "
+        "layout, fixtures, signage, screens, furniture, colours. Only improve lighting and "
+        "exposure, straighten, and remove small temporary litter. Do not add anything."
+    ),
+    "scene": (
+        " Photorealistic. If reference photos are attached, they show the real venue: keep its "
+        "layout, structure, furniture, signage and screens exactly as in the references and do "
+        "not add fixtures, heaters, decorations or screens that are not there."
+    ),
+    "illustration": (
+        " Clearly an illustration or graphic poster, not a photograph."
+    ),
+}
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 JOBS = ROOT / "image-jobs"
 DONE = JOBS / "done"
 
 
-def call_gemini(model, prompt, aspect_ratio, key):
+def image_part(path):
+    data = (ROOT / path).read_bytes()
+    mime = "image/png" if path.lower().endswith(".png") else "image/jpeg"
+    return {"inlineData": {"mimeType": mime, "data": base64.b64encode(data).decode()}}
+
+
+def call_gemini(model, prompt, aspect_ratio, key, references=()):
+    parts = [image_part(r) for r in references] + [{"text": prompt}]
     body = {
-        "contents": [{"parts": [{"text": prompt}]}],
+        "contents": [{"parts": parts}],
         "generationConfig": {"responseModalities": ["IMAGE"]},
     }
     if aspect_ratio:
@@ -73,13 +106,17 @@ def save(raw, out_path):
 
 def run_job(path, key):
     job = json.loads(path.read_text())
-    prompt = job["prompt"].strip() + HOUSE_RULES
+    if "ai" not in pathlib.Path(job["output"]).stem.lower().split("-"):
+        return {"status": "failed", "errors": ["output file name must include '-ai' (guidelines rule 5)"]}
+    mode = job.get("mode", "scene")
+    refs = job.get("references", [])
+    prompt = job["prompt"].strip() + MODE_RULES.get(mode, "") + HOUSE_RULES
     out = ROOT / job["output"]
     models = [job["model"]] if job.get("model") else DEFAULT_MODELS
     errors = []
     for model in models:
         try:
-            raw = call_gemini(model, prompt, job.get("aspect_ratio"), key)
+            raw = call_gemini(model, prompt, job.get("aspect_ratio"), key, refs)
             save(raw, out)
             return {"status": "ok", "model": model, "output": job["output"],
                     "url": f"https://raw.githubusercontent.com/gmarshall87/louden-media/main/{job['output']}"}

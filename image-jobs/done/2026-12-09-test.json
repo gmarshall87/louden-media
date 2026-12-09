@@ -1,11 +1,11 @@
 {
   "prompt": "Photorealistic close-up of a freshly poured pint of lager on a dark wooden pub bar, warm amber lighting, cosy traditional Glasgow pub interior softly blurred behind, royal blue and red accents, Instagram promotional photo.",
-  "output": "generated/2026-12-09-test-pint.jpg",
+  "output": "generated/2026-12-09-test-pint-ai.jpg",
   "aspect_ratio": "4:5",
   "result": {
     "status": "ok",
     "model": "gemini-3.1-flash-image-preview",
-    "output": "generated/2026-12-09-test-pint.jpg",
-    "url": "https://raw.githubusercontent.com/gmarshall87/louden-media/main/generated/2026-12-09-test-pint.jpg"
+    "output": "generated/2026-12-09-test-pint-ai.jpg",
+    "url": "https://raw.githubusercontent.com/gmarshall87/louden-media/main/generated/2026-12-09-test-pint-ai.jpg"
   }
 }
