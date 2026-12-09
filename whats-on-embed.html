@@ -13,6 +13,16 @@
 #lwo .lwo-note{font-size:.9em;margin:2px 0 0;line-height:1.4;color:#001B42}
 #lwo .lwo-btn{margin-top:auto;display:block;text-align:center;background:#001B42;color:#fff !important;padding:10px 12px;border-radius:4px;font-weight:700;text-decoration:none !important}
 #lwo .lwo-btn:hover{background:#1E5FA0}
+#lwo .lwo-next{background:#001B42;color:#fff;border-radius:8px;border-top:6px solid #CE2930;padding:26px 24px 28px;margin:0 0 18px;text-align:center}
+#lwo .lwo-next .lwo-k{margin:0 0 8px;font-size:.85em;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9DBBEA}
+#lwo .lwo-next .lwo-t{margin:0 0 8px;font-size:2em;font-weight:800;line-height:1.1;color:#fff;text-transform:uppercase}
+#lwo .lwo-next .lwo-m{margin:0 0 14px;font-size:1.05em;line-height:1.45;color:#fff}
+#lwo .lwo-next .lwo-o{display:inline-block;margin:0;background:#CE2930;color:#fff;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:9px 16px;border-radius:4px}
+#lwo .lwo-next .lwo-n{margin:14px auto 0;max-width:560px;font-size:1em;line-height:1.45;color:#fff}
+#lwo .lwo-next .lwo-b{display:inline-block;margin-top:16px;background:#fff;color:#001B42 !important;padding:10px 18px;border-radius:4px;font-weight:700;text-decoration:none !important}
+#lwo .lwo-next .lwo-b:hover{background:#F7F5F0}
+#lwo .lwo-up{margin:0 0 12px;font-size:.85em;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1E5FA0;text-align:left}
+@media(max-width:640px){#lwo .lwo-next .lwo-t{font-size:1.5em}#lwo .lwo-next{padding:22px 16px 24px}}
 #lwo .lwo-foot{margin:20px 0 0;font-size:.9em;color:#4a5568}
 </style>
 <script>
@@ -31,15 +41,24 @@
       var wrap=el('section');wrap.id='lwo';
       wrap.appendChild(el('h2',null,"What's on at The Louden"));
       wrap.appendChild(el('p','lwo-sub','Every Rangers game, home and away, plus every Saturday.'));
+      function metaLine(i){var m=[i.where];m.push(i.status==='provisional'||!i.kickoff?'Kick-off TBC':'Kick-off '+i.kickoff);if(i.tv)m.push(i.tv);return m.filter(Boolean).join(' \u00b7 ');}
+      var n=items[0],rest=items.slice(1);
+      var tm=new Date();tm.setDate(tm.getDate()+1);var tmr=tm.getFullYear()+'-'+String(tm.getMonth()+1).padStart(2,'0')+'-'+String(tm.getDate()).padStart(2,'0');
+      var lead=el('div','lwo-next');
+      lead.appendChild(el('p','lwo-k',(n.date===t?'Today':n.date===tmr?'Tomorrow':'Next')+' at The Louden \u00b7 '+nice(n.date)));
+      lead.appendChild(el('p','lwo-t',n.title));
+      lead.appendChild(el('p','lwo-m',metaLine(n)));
+      if(n.open)lead.appendChild(el('p','lwo-o','Open from '+n.open));
+      if(n.note)lead.appendChild(el('p','lwo-n',n.note));
+      if(n.link){var la=el('a','lwo-b',n.linkText||'Find out more');la.href=n.link;if(n.link.indexOf(location.hostname)<0){la.target='_blank';la.rel='noopener';}lead.appendChild(la);}
+      wrap.appendChild(lead);
       var grid=el('div','lwo-grid');
-      items.forEach(function(i){
+      if(rest.length)wrap.appendChild(el('p','lwo-up','Coming up'));
+      rest.forEach(function(i){
         var c=el('div','lwo-card'+(i.kind==='cup'?' cup':''));
         c.appendChild(el('p','lwo-date',nice(i.date)));
         c.appendChild(el('p','lwo-title',i.title));
-        var meta=[i.where];
-        meta.push(i.status==='provisional'||!i.kickoff?'Kick-off TBC':'Kick-off '+i.kickoff);
-        if(i.tv)meta.push(i.tv);
-        c.appendChild(el('p','lwo-meta',meta.filter(Boolean).join(' · ')));
+        c.appendChild(el('p','lwo-meta',metaLine(i)));
         if(i.open)c.appendChild(el('p','lwo-open','The Louden open from '+i.open));
         if(i.note)c.appendChild(el('p','lwo-note',i.note));
         if(i.link){var a=el('a','lwo-btn',i.linkText||'Book now');a.href=i.link;a.target='_blank';a.rel='noopener';c.appendChild(a);}
