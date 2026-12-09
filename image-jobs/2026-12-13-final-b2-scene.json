@@ -1,0 +1,7 @@
+{
+  "prompt": "Photorealistic photo of exactly this covered beer garden (the attached reference is the real venue) on a December afternoon before a big match. Keep the roof, black block walls, the two round pub plaques (copy them exactly from the reference, do not redraw their lettering), the wall-mounted screen position and the tall blue poseur tables exactly as in the reference. The screen is switched on showing an out-of-focus TV studio in deep blue tones, no pitch, no stadium, no graphics. Late winter light, roof lights on. Four or five relaxed adults aged 35 to 60, in plain dark navy, royal blue and red winter jackets with no badges or logos, standing at two tables chatting, one holding an ordinary pint. Plenty of empty tables visible. Candid, natural.",
+  "mode": "scene",
+  "references": ["refs/beer-garden-empty-2026-10.jpg"],
+  "output": "generated/2026-12-13-final-b2-beer-garden-scene-ai.jpg",
+  "aspect_ratio": "4:5"
+}
