@@ -83,6 +83,7 @@ function build(j) {
     }
   }
   if (o.bg && BACKGROUNDS[o.bg]) { o.bgpos = o.bgpos || BACKGROUNDS[o.bg].pos; o.bg = path.join(REPO, BACKGROUNDS[o.bg].file); }
+  if (o.bg && !fs.existsSync(o.bg)) { console.log('WARNING background not found, plain navy used: ' + o.bg); o.bg = undefined; }
   return o;
 }
 
