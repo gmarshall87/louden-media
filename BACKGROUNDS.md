@@ -60,3 +60,7 @@ Lounge backgrounds are not to be used on League Cup final posts (13 Dec 2026).
 Frontage notes: there are two frontage views, angled (from the pub's own listing photo) and square-on. Both carry the same logo treatment, made by tools/front-logo-place.py. The earlier pale-disc versions (generated/2026-12-11-bg-front-logo-ai.jpg and generated/2026-12-11-bg-front-angle-logo-ai.jpg) are superseded. The fascia lettering is left out (AI lettering garbles); the emblem on the wall is the pub's standard logo on a royal blue roundel with a white rim and white outline, set in the wall's perspective, with the tagline reversed to white so it reads on blue (v2, after Greg asked for a better logo on 10 Dec). The real wall has a slightly different painted version. A draft with an AI-drawn emblem is in generated/rejected/.
 
 Seen on the pub's Google listing (10 Dec 2026), for future backgrounds: the beer garden has round blue tables printed with the Louden logo, patio heaters and umbrellas.
+
+## Google Drive copy
+
+The ten working backgrounds are mirrored in Greg's Google Drive: Louden Content Library > Graphic backgrounds (illustrations), folder id 1w0Y7X_Qw59tHRiXvpAhL1GVKG9ZCwzXs, copied 10 Dec 2026 under plain names (01 Bar - long view.jpg to 10 Frontage - square-on view.jpg) with a READ ME. When a background in the table changes, upload the new version to that folder under the same name and remove the old one.
