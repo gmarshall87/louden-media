@@ -1,0 +1,9 @@
+{
+  "prompt": "A new illustration in exactly the same flat screen-print style, palette and grain as the attached image, of a different room in the same pub: a seated lounge. A long wall, partly white and partly deep red, hung with a neat row of framed pictures and below it a grid of many small frames, all shown as simple abstract blocks of blue and cream with no faces, no figures and no detail. To the right, one large wall-mounted screen glowing a plain soft blue-white with nothing on it. A strip of blue light runs along the top edge of the wall under the ceiling. In the lower half, rows of small rectangular tables with dark tops, each with four plain black chairs, set out for people to sit and watch. No hanging lights. No people. No text, no logos, no signage. Keep the top 40 percent of the picture calm dark navy ceiling with very little detail, because text will be placed there.",
+  "references": [
+    "generated/2026-12-10-bg-pies-straight-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-lounge-draft-ai.jpg",
+  "aspect_ratio": "4:5"
+}
