@@ -1,15 +1,90 @@
-// Louden standard graphic v2 (Saturday / matchday), photo or illustration background.
-// Usage (from a folder with node_modules): node louden-matchday-graphic-v2.js jobs.json
-// Job fields: out, bg, bgpos, script, h1, sub, bandA, bandB, note, fix, areas, ft2
+// Louden standard graphic v2 (Saturday / matchday / heads-up), illustrated background.
+// The standard from 10 Dec 2026. Backgrounds and their rules are in BACKGROUNDS.md.
+//
+// Run from a working folder OUTSIDE the repo that has the fonts installed:
+//   npm i @fontsource/anton @fontsource/oswald @fontsource/permanent-marker
+//   LOUDEN_REPO=/home/claude/louden-media NODE_PATH="$(npm root -g)" node louden-matchday-graphic-v2.js jobs.json
+// Output is a 1080x1350 JPG per job.
+//
+// STANDARD JOBS (the script writes the wording):
+//   {"out":"2026-12-19-saturday-ibrox.jpg","kind":"saturday","date":"2026-12-19","open":"11am"}
+//   {"out":"2026-12-20-rangers-v-hearts.jpg","kind":"matchday","date":"2026-12-20","home":"Rangers","away":"Hearts",
+//    "venue":"Ibrox","kickoff":"2.30pm","open":"11am","tv":"Sky Sports"}
+//   {"out":"2026-12-20-rangers-v-hearts-headsup.jpg","kind":"headsup", ...same fields as matchday}
+// Optional on any job: "tv" (omit for pay-per-view or no UK broadcast), "kickoff" (omit when the time is TBC),
+//   "note" (replaces the small line under the band), "areas" (footer, default "BAR \u00b7 LOUNGE \u00b7 BEER GARDEN"),
+//   "noLounge": true (keeps Lounge backgrounds out and drops the Lounge from the footer),
+//   "bg": one of the keys in BACKGROUNDS below, to choose the background yourself.
+// Without "bg" the background rotates by date, so consecutive posts differ.
+//
+// CUSTOM JOBS (you write every line): out, bg (key or file path), bgpos, script, h1, sub, bandA, bandB, note, fix, areas, ft2
 const { chromium } = require('playwright');
 const fs = require('fs');
+const path = require('path');
+const REPO = process.env.LOUDEN_REPO || path.resolve(__dirname, '..');
 const f = (p) => 'data:font/woff2;base64,' + fs.readFileSync(p).toString('base64');
 const anton = f('node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2');
 const osw5 = f('node_modules/@fontsource/oswald/files/oswald-latin-500-normal.woff2');
 const osw7 = f('node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2');
 const pm = f('node_modules/@fontsource/permanent-marker/files/permanent-marker-latin-400-normal.woff2');
-const logo = 'data:image/png;base64,' + fs.readFileSync('/home/claude/louden-media/tools/logo_crop.png').toString('base64');
+const logoPath = fs.existsSync(path.join(REPO, 'tools/logo_crop.png')) ? path.join(REPO, 'tools/logo_crop.png') : 'logo_crop.png';
+const logo = 'data:image/png;base64,' + fs.readFileSync(logoPath).toString('base64');
 const img = (p) => 'data:image/jpeg;base64,' + fs.readFileSync(p).toString('base64');
+
+// Agreed working set (BACKGROUNDS.md). The pie background is never chosen automatically.
+const BACKGROUNDS = {
+  'bar-table':     { file: 'generated/2026-12-13-final-e3b-bar-table-logo-ai.jpg', pos: 'center bottom' },
+  'bar-taps':      { file: 'generated/2026-12-10-bg-bar-taps-v3-ai.jpg', pos: 'center bottom' },
+  'pies':          { file: 'generated/2026-12-10-bg-pies-straight-ai.jpg', pos: 'center bottom' },
+  'screens':       { file: 'generated/2026-12-10-bg-screens-logo-ai.jpg', pos: 'center bottom' },
+  'garden-evening':{ file: 'generated/2026-12-13-final-e2b-beer-garden-plaques-ai.jpg', pos: 'center top' },
+  'garden-golden': { file: 'generated/2026-12-10-bg-garden-golden-ai.jpg', pos: 'center 92%' },
+  'lounge-wide':   { file: 'generated/2026-12-10-bg-lounge-wide-v2-ai.jpg', pos: 'center bottom', lounge: true },
+  'lounge-seats':  { file: 'generated/2026-12-10-bg-lounge-seats-ai.jpg', pos: 'center bottom', lounge: true },
+};
+const ROTATION = {
+  saturday: ['garden-golden', 'lounge-wide', 'garden-evening', 'bar-table'],
+  home:     ['bar-table', 'lounge-seats', 'bar-taps', 'lounge-wide'],
+  away:     ['screens', 'lounge-seats', 'bar-taps', 'bar-table'],
+};
+const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DOT = ' <span style="color:#8fb3ff">\u00b7</span> ';
+const up = (s) => String(s || '').toUpperCase();
+
+function build(j) {
+  const o = Object.assign({}, j);
+  if (j.kind) {
+    const [y, m, d] = j.date.split('-').map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d));
+    const dateText = DAYS[dt.getUTCDay()] + ' ' + d + ' ' + MONTHS[m - 1];
+    const dayOfYear = Math.round((dt - Date.UTC(y, 0, 0)) / 864e5);
+    const isHome = /^rangers$/i.test(j.home || '');
+    const group = j.kind === 'saturday' ? 'saturday' : (isHome ? 'home' : 'away');
+    if (!o.bg) {
+      let list = ROTATION[group];
+      if (j.noLounge) list = list.filter((k) => !BACKGROUNDS[k].lounge);
+      o.bg = list[(dayOfYear + (j.kind === 'headsup' ? 1 : 0)) % list.length];
+    }
+    if (j.noLounge && !o.areas) o.areas = 'BAR \u00b7 BEER GARDEN';
+    o.bandA = o.bandA || 'OPEN FROM';
+    o.bandB = o.bandB || up(j.open || '11am');
+    o.fix = o.fix === undefined ? 'ACROSS FROM IBROX SUBWAY STATION' : o.fix;
+    if (j.kind === 'saturday') {
+      o.script = o.script || dateText;
+      o.h1 = o.h1 || 'SATURDAY AT<br>THE LOUDEN';
+      o.sub = o.sub || 'OPEN EVERY SATURDAY';
+      o.note = o.note === undefined ? 'WALK IN <span>\u00b7</span> FIRST COME, FIRST SERVED' : o.note;
+    } else {
+      o.script = o.script || ((j.kind === 'headsup' ? 'Tomorrow' : 'Matchday') + ' \u00b7 ' + dateText);
+      o.h1 = o.h1 || (up(j.home) + '<br><span>V</span> ' + up(j.away));
+      o.sub = o.sub || [up(j.venue), j.kickoff ? 'KICK-OFF ' + up(j.kickoff) : ''].filter(Boolean).join(DOT);
+      o.note = o.note === undefined ? (j.tv ? 'LIVE ON ' + up(j.tv) : 'WALK IN <span>\u00b7</span> FIRST COME, FIRST SERVED') : o.note;
+    }
+  }
+  if (o.bg && BACKGROUNDS[o.bg]) { o.bgpos = o.bgpos || BACKGROUNDS[o.bg].pos; o.bg = path.join(REPO, BACKGROUNDS[o.bg].file); }
+  return o;
+}
 
 const page = (o) => `<!doctype html><html><head><style>
 @font-face{font-family:Anton;src:url(${anton})}
@@ -43,7 +118,7 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Oswald,sans-serif;ba
 .ft1{font-family:Anton;font-size:56px;color:#10285e;letter-spacing:1px}.ft2{font-weight:500;font-size:33px;color:#2b58a8;letter-spacing:3px;margin-top:6px}
 </style></head><body>
 <div class="top"><div class="photo"></div>${o.bg ? '<div class="shade"></div>' : `<div class="dots"></div><img class="wm" src="${logo}">`}<div class="str"></div>
-<div class="c script">${o.script||""}</div>
+<div class="c script"><span id="sc" style="display:inline-block;white-space:nowrap">${o.script||""}</span></div>
 <div class="c h1"><div id="h1">${o.h1||""}</div></div>
 ${o.sub?`<div class="c sub"><span class="pill">${o.sub}</span></div>`:''}
 <div class="band"><span class="a">${o.bandA||"OPEN FROM"}</span><span class="b">${o.bandB||"11AM"}</span></div>
@@ -57,12 +132,15 @@ ${o.fix?`<div class="c fix"><span class="pill">${o.fix}</span></div>`:""}
   const jobs = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
   const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
   const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
-  for (const j of jobs) {
+  for (const job of jobs) {
+    const j = build(job);
     await p.setContent(page(j), { waitUntil: 'load' });
     await p.evaluate(() => document.fonts.ready);
     await p.evaluate(() => { const h=document.getElementById('h1'); let fs=140; while(h.scrollWidth>980 && fs>80){ fs-=4; h.parentElement.style.fontSize=fs+'px'; } });
+    await p.evaluate(() => { const s=document.getElementById('sc'); let fs=54; while(s.scrollWidth>900 && fs>34){ fs-=2; s.parentElement.style.fontSize=fs+'px'; } });
     await p.waitForTimeout(300);
     await p.screenshot({ path: j.out, type: 'jpeg', quality: 92 });
+    console.log(j.out + '  background: ' + (job.bg || path.basename(j.bg || 'none')));
   }
   await b.close();
 })();

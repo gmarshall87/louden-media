@@ -17,3 +17,15 @@ All are illustrations (no people, no player images, no brand badges). Anything i
 Open points
 - The four bar images are not drawn from a photo of the Bar. Greg has confirmed the bar does not turn a corner. They need checking against a people-free Bar photo.
 - Lounge backgrounds are not to be used on League Cup final posts (13 Dec 2026): the Lounge is not promoted for that day.
+
+## How the standard graphics use these (from 10 Dec 2026)
+
+`tools/louden-matchday-graphic-v2.js` is the standard template for Saturday, matchday and heads-up graphics. It picks a background by date so consecutive posts differ:
+
+- Saturday posts: beer garden golden light, Lounge wide, beer garden evening, bar table
+- Rangers at home: bar table, Lounge seats, bar taps, Lounge wide
+- Rangers away: screens, Lounge seats, bar taps, bar table
+
+The pie background is never picked automatically. It is only for a post Greg has asked to be about the pies.
+A job with `"noLounge": true` keeps the Lounge backgrounds out and drops the Lounge from the footer.
+No new images are generated in a scheduled run. Only the files listed above are used.
