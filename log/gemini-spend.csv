@@ -19,3 +19,5 @@ date_utc,job,model,status,output,est_usd
 2026-12-10 12:54,2026-12-10-bg-pies-straight.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-10-bg-pies-straight-ai.jpg,0.067
 2026-12-10 12:55,2026-12-10-bg-bar-taps-v3.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-10-bg-bar-taps-v3-ai.jpg,0.067
 2026-12-10 12:59,2026-12-10-bg-lounge-draft.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-10-bg-lounge-draft-ai.jpg,0.067
+2026-12-10 17:02,2026-12-10-bg-lounge-seats.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-10-bg-lounge-seats-ai.jpg,0.067
+2026-12-10 17:02,2026-12-10-bg-lounge-wide.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-10-bg-lounge-wide-ai.jpg,0.067
