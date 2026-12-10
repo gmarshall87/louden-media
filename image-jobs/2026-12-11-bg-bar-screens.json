@@ -1,0 +1,11 @@
+{
+  "prompt": "Using the first two attached photos of the same bar room as the reference for what it really looks like, draw an illustration in exactly the flat screen-print style, palette and grain of the third attached image. The view is the one in the first photo: standing a few steps back from the bar and looking along it, so the bar runs in one single straight line from the left edge of the picture away to the right edge. The bar does not turn a corner and has no return at either end; it simply runs out of the picture on both sides. The bar front is a row of white rectangular panels, each crossed corner to corner by royal blue beams forming an X, framed in royal blue, exactly as in the photos, and it fills the lower third of the picture. The bar top is dark, almost black, with a few plain chrome taps. Behind it the back bar is royal blue and softly lit, with simple unlabelled bottle shapes and glasses and a thin strip of blue light under the shelf. Above the bar a row of four flat screens hangs on the dark wall, large and clear in the middle of the picture; every screen glows a plain soft blue-white with nothing shown on it, and the wall between the screens is plain dark navy with no lettering. The floor is plain royal blue with only one red band and one cream band, both running straight along the foot of the bar, and no other pattern. The ceiling has deep red recessed panels edged in white coving between broad royal blue beams, with small round recessed downlights, and is in evening shadow so the top 35 percent of the picture is calm and dark with very little detail, because text will be placed there. There are no hanging lights, pendants or lampshades. No people. No text, no lettering, no logos, no signage, no framed pictures. Do not add anything that is not in the photos.",
+  "references": [
+    "refs/bar-empty-long-supplied-2026-12-10.jpg",
+    "refs/bar-empty-tables-supplied-2026-12-10.jpg",
+    "generated/2026-12-10-bg-lounge-seats-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-11-bg-bar-screens-ai.jpg",
+  "aspect_ratio": "4:5"
+}
