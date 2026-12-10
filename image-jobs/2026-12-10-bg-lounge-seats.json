@@ -1,0 +1,11 @@
+{
+  "prompt": "Using the first two attached photos of the same room as the reference for what it really looks like, draw an illustration in exactly the flat screen-print style, palette and grain of the third attached image. The view is from the seating area looking towards the long straight bar: a blue bar front set with alternating red and white rectangular panels, a dark bar top, plain taps, the back bar softly lit, and screens above it. In the lower half, a few rectangular tables with dark tops and plain black chairs, set out in front of the bar on the blue floor with its red and cream stripes. The ceiling is in evening shadow, deep navy, with small warm downlights, so the top 40 percent of the picture is calm and dark for text to sit on. Every framed picture on the walls is shown as a simple abstract block of cream and blue with no faces, no figures and no detail. The red five-pointed stars on the blue panels are plain, with no lettering and no badge. Every screen glows a plain soft blue-white with nothing shown on it. Beer taps are plain chrome with no badges or pump clips, and bottles are simple shapes with no labels. No people. No text, no logos, no signage. Do not add anything that is not in the photo.",
+  "references": [
+    "refs/lounge-empty-bar-tables-2020-10-12.jpg",
+    "refs/lounge-empty-island-supplied-2026-12-10.jpg",
+    "generated/2026-12-10-bg-pies-straight-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-lounge-seats-ai.jpg",
+  "aspect_ratio": "4:5"
+}

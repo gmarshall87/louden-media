@@ -1,0 +1,10 @@
+{
+  "prompt": "Redraw the room in the first attached photo as an illustration in exactly the flat screen-print style, palette and grain of the second attached image. Keep the photo's viewpoint and layout faithfully: the long straight bar running down the right side with a dark top and a blue front set with alternating red and white rectangular panels, the row of taps along it, the round globe lights hanging above the bar, the screens above the back bar, the blue floor with the red and cream stripes running alongside the bar, the deep blue wall and pillar on the left with rows of framed pictures and red stars, and the steps at the far end. Show it in the evening: the coffered ceiling is in shadow, deep navy, with its rows of small warm downlights, so the top 40 percent of the picture is calm and dark for text to sit on. Every framed picture on the walls is shown as a simple abstract block of cream and blue with no faces, no figures and no detail. The red five-pointed stars on the blue panels are plain, with no lettering and no badge. Every screen glows a plain soft blue-white with nothing shown on it. Beer taps are plain chrome with no badges or pump clips, and bottles are simple shapes with no labels. No people. No text, no logos, no signage. Do not add anything that is not in the photo.",
+  "references": [
+    "refs/lounge-empty-wide-supplied-2026-12-10.jpg",
+    "generated/2026-12-10-bg-pies-straight-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-lounge-wide-ai.jpg",
+  "aspect_ratio": "4:5"
+}
