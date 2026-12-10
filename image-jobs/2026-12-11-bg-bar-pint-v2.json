@@ -1,0 +1,9 @@
+{
+  "prompt": "Recreate the attached illustration exactly, same style, palette, grain, composition, straight bar, screens and ceiling, with one change: remove the plate, the pie, the roll and the napkin from the bar top, and in their place stand one single pint of lager with a modest head on the dark bar top. Nothing else changes. The bar stays one single straight run with no bend or corner. No hanging lights. Every screen stays a plain soft blue-white with nothing shown on it. No people. No text, no lettering, no logos, no signage.",
+  "references": [
+    "generated/2026-12-11-bg-bar-pies-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-11-bg-bar-pint-v2-ai.jpg",
+  "aspect_ratio": "4:5"
+}
