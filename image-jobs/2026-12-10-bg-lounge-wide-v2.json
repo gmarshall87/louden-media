@@ -1,0 +1,10 @@
+{
+  "prompt": "Recreate the first attached illustration exactly, same style, palette, grain and composition, with one change: the top surface of the long bar counter on the right, where the taps stand, is black, as in the second attached photo, not red. The same applies to the short counter top on the left wall: black, not red. Everything else stays the same, including the red and white panels on the bar front and the red and cream stripes on the floor. No people. No text, no logos, no signage. Framed pictures stay plain abstract blocks, stars stay plain, screens stay plain.",
+  "references": [
+    "generated/2026-12-10-bg-lounge-wide-ai.jpg",
+    "refs/lounge-empty-wide-supplied-2026-12-10.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-lounge-wide-v2-ai.jpg",
+  "aspect_ratio": "4:5"
+}
