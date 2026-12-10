@@ -17,7 +17,7 @@
 //   "bg": one of the keys in BACKGROUNDS below, to choose the background yourself.
 // Without "bg" the background rotates by date, so consecutive posts differ.
 //
-// CUSTOM JOBS (you write every line): out, bg (key or file path), bgpos, script, h1, sub, bandA, bandB, note, fix, areas, ft2
+// CUSTOM JOBS (you write every line): out, bg (key or file path), bgpos, bgsize, script, h1, sub, bandA, bandB, note, fix, areas, ft2
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -33,19 +33,21 @@ const img = (p) => 'data:image/jpeg;base64,' + fs.readFileSync(p).toString('base
 
 // Agreed working set (BACKGROUNDS.md). The pie background is never chosen automatically.
 const BACKGROUNDS = {
-  'bar-table':     { file: 'generated/2026-12-13-final-e3b-bar-table-logo-ai.jpg', pos: 'center bottom' },
-  'bar-taps':      { file: 'generated/2026-12-10-bg-bar-taps-v3-ai.jpg', pos: 'center bottom' },
-  'pies':          { file: 'generated/2026-12-10-bg-pies-straight-ai.jpg', pos: 'center bottom' },
-  'screens':       { file: 'generated/2026-12-10-bg-screens-logo-ai.jpg', pos: 'center bottom' },
+  // Bar and frontage: redrawn 11 Dec 2026 from the real Bar and frontage photos Greg supplied.
+  'bar-long':      { file: 'generated/2026-12-11-bg-bar-screens-ai.jpg', pos: 'center top' },
+  'bar-tables':    { file: 'generated/2026-12-11-bg-bar-tables-ai.jpg', pos: 'center bottom' },
+  'bar-pint':      { file: 'generated/2026-12-11-bg-bar-pint-ai.jpg', pos: 'center top' },
+  'pies':          { file: 'generated/2026-12-11-bg-bar-pies-ai.jpg', pos: 'center top' },
+  'front':         { file: 'generated/2026-12-11-bg-front-logo-ai.jpg', pos: '100% 6%', size: '1242px auto' },
   'garden-evening':{ file: 'generated/2026-12-13-final-e2b-beer-garden-plaques-ai.jpg', pos: 'center top' },
   'garden-golden': { file: 'generated/2026-12-10-bg-garden-golden-ai.jpg', pos: 'center 92%' },
   'lounge-wide':   { file: 'generated/2026-12-10-bg-lounge-wide-v2-ai.jpg', pos: 'center bottom', lounge: true },
   'lounge-seats':  { file: 'generated/2026-12-10-bg-lounge-seats-ai.jpg', pos: 'center bottom', lounge: true },
 };
 const ROTATION = {
-  saturday: ['garden-golden', 'lounge-wide', 'garden-evening', 'bar-table'],
-  home:     ['bar-table', 'lounge-seats', 'bar-taps', 'lounge-wide'],
-  away:     ['screens', 'lounge-seats', 'bar-taps', 'bar-table'],
+  saturday: ['front', 'garden-golden', 'lounge-wide', 'bar-tables', 'garden-evening'],
+  home:     ['bar-long', 'lounge-seats', 'front', 'bar-pint', 'lounge-wide'],
+  away:     ['bar-long', 'lounge-seats', 'bar-tables', 'bar-pint'],
 };
 const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -82,7 +84,7 @@ function build(j) {
       o.note = o.note === undefined ? (j.tv ? 'LIVE ON ' + up(j.tv) : 'WALK IN <span>\u00b7</span> FIRST COME, FIRST SERVED') : o.note;
     }
   }
-  if (o.bg && BACKGROUNDS[o.bg]) { o.bgpos = o.bgpos || BACKGROUNDS[o.bg].pos; o.bg = path.join(REPO, BACKGROUNDS[o.bg].file); }
+  if (o.bg && BACKGROUNDS[o.bg]) { o.bgpos = o.bgpos || BACKGROUNDS[o.bg].pos; o.bgsize = o.bgsize || BACKGROUNDS[o.bg].size; o.bg = path.join(REPO, BACKGROUNDS[o.bg].file); }
   if (o.bg && !fs.existsSync(o.bg)) { console.log('WARNING background not found, plain navy used: ' + o.bg); o.bg = undefined; }
   return o;
 }
@@ -95,7 +97,7 @@ const page = (o) => `<!doctype html><html><head><style>
 *{margin:0;box-sizing:border-box}
 body{width:1080px;height:1350px;overflow:hidden;font-family:Oswald,sans-serif;background:#f3f0e8}
 .top{position:absolute;left:0;top:0;width:1080px;height:1090px;overflow:hidden;background:#0a1a42}
-.photo{position:absolute;inset:0;background:${o.bg ? `url(${img(o.bg)}) ${o.bgpos || "center"}/cover` : "radial-gradient(ellipse at 50% 40%,#1d3f8a 0%,#10285e 55%,#0a1a42 100%)"}}
+.photo{position:absolute;inset:0;background:${o.bg ? `url(${img(o.bg)}) ${o.bgpos || "center"}/${o.bgsize || "cover"}` : "radial-gradient(ellipse at 50% 40%,#1d3f8a 0%,#10285e 55%,#0a1a42 100%)"}}
 .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1.2px,transparent 1.3px);background-size:8px 8px}
 .wm{position:absolute;left:50%;top:640px;width:560px;transform:translateX(-50%);opacity:.08;filter:grayscale(1) brightness(2)}
 .fixbig{top:690px;font-family:Anton;font-size:104px}.fixbig span{color:#8fb3ff}
