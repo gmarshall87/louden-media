@@ -45,7 +45,7 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Oswald,sans-serif;ba
 <div class="c h1">${o.h1||"NO TICKET<br>NEEDED"}</div>
 <div class="c sub"><span class="pill">${o.sub||'JUST WALK IN <span style="color:#8fb3ff">·</span> BAR &amp; BEER GARDEN'}</span></div>
 <div class="band"><span class="a">${o.bandA||"OPEN FROM"}</span><span class="b">${o.bandB||"11AM"}</span></div>
-<div class="c note"><span class="pill">SEATS SOLD OUT <span>·</span> PLENTY OF ROOM TO STAND</span></div>
+<div class="c note"><span class="pill">SEATS AND STANDING <span>·</span> FIRST COME, FIRST SERVED</span></div>
 ${o.bg ? '' : '<!--'}<div class="c fix"><span class="pill">RANGERS <span>V</span> HIBS · 3PM · PREMIER SPORTS</span></div>${o.bg ? '' : '-->'}
 </div>
 <div class="foot"><img src="${logo}"><div><div class="ft1">BAR · BEER GARDEN</div><div class="ft2">WALK-INS · OPEN TO ALL OVER 18s</div></div></div>
