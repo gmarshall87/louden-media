@@ -1,0 +1,9 @@
+{
+  "prompt": "Recreate the attached illustration exactly, same style, palette, grain and composition, with one change: remove the hanging round paper lantern and its cord completely, so there are no hanging lights, pendants or lampshades anywhere. The ceiling there is plain dark navy. The two screens still glow a plain soft blue-white with nothing shown on them, and the round table tops stay plain royal blue. No people. No text, no logos, no signage. Keep the top 45 percent of the picture calm and dark with very little detail, because text will be placed there, and put the main detail in the lower half.",
+  "references": [
+    "generated/2026-12-10-bg-screens-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-screens-v2-ai.jpg",
+  "aspect_ratio": "4:5"
+}
