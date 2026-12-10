@@ -34,7 +34,7 @@ const img = (p) => 'data:image/jpeg;base64,' + fs.readFileSync(p).toString('base
 // Agreed working set (BACKGROUNDS.md). The pie background is never chosen automatically.
 const BACKGROUNDS = {
   // Bar and frontage: redrawn 11 Dec 2026 from the real Bar and frontage photos Greg supplied.
-  'bar-long':      { file: 'generated/2026-12-11-bg-bar-screens-ai.jpg', pos: 'center top' },
+  'bar-long':      { file: 'generated/2026-12-11-bg-bar-long-ai.jpg', pos: 'center top' },
   'bar-tables':    { file: 'generated/2026-12-11-bg-bar-tables-ai.jpg', pos: 'center bottom' },
   'bar-pint':      { file: 'generated/2026-12-11-bg-bar-pint-ai.jpg', pos: 'center top' },
   'pies':          { file: 'generated/2026-12-11-bg-bar-pies-ai.jpg', pos: 'center top' },

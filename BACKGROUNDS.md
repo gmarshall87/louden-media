@@ -8,7 +8,7 @@ The Bar and frontage set was redrawn on 11 Dec 2026 from Bar and frontage photos
 
 | Key in the script | Background | File | Drawn from | Used for |
 |---|---|---|---|---|
-| bar-long | Bar, long view | generated/2026-12-11-bg-bar-screens-ai.jpg | refs/bar-empty-long-supplied-2026-12-10.jpg, refs/bar-empty-tables-supplied-2026-12-10.jpg | home and away games |
+| bar-long | Bar, long view | generated/2026-12-11-bg-bar-long-ai.jpg (cropped from generated/2026-12-11-bg-bar-long-angle-ai.jpg to drop an invented floor shape) | refs/bar-empty-long-supplied-2026-12-10.jpg, refs/bar-empty-tables-supplied-2026-12-10.jpg | home and away games |
 | bar-tables | Bar, tables and chairs | generated/2026-12-11-bg-bar-tables-ai.jpg | same two Bar photos | away games, Saturdays |
 | bar-pint | Bar top with a pint | generated/2026-12-11-bg-bar-pint-ai.jpg | same two Bar photos | home and away games |
 | pies | Bar top with pie and roll and sausage | generated/2026-12-11-bg-bar-pies-ai.jpg | same two Bar photos | only when Greg asks for a post about the pies |
