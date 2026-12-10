@@ -1,0 +1,9 @@
+{
+  "prompt": "A new illustration in exactly the same flat screen-print style, palette and grain as the attached image, set at the same red-topped pub bar. In the lower third, on the straight bar top in the foreground: a Scottish Scotch pie with a golden pastry rim on a small white paper plate, and beside it a soft white morning roll filled with a flat square sausage, on a white paper napkin. Plain chrome beer taps with no badges further along the bar. Simple, appetising, not fancy. The bar counter is one single straight run along the left side of the picture, receding into the distance. It does not turn a corner, has no return and no curved end: in the foreground the straight bar top simply runs out of the bottom edge of the frame. No people. No text, no logos, no signage. Keep the top 45 percent of the picture calm dark navy with very little detail, because text will be placed there, and put the main detail in the lower half.",
+  "references": [
+    "generated/2026-12-13-final-e3-bar-table-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-pies-straight-ai.jpg",
+  "aspect_ratio": "4:5"
+}
