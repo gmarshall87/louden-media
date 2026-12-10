@@ -12,7 +12,7 @@ The Bar and frontage set was redrawn on 11 Dec 2026 from Bar and frontage photos
 | bar-tables | Bar, tables and chairs | generated/2026-12-11-bg-bar-tables-ai.jpg | same two Bar photos | away games, Saturdays |
 | bar-pint | Bar top with a pint | generated/2026-12-11-bg-bar-pint-v2-ai.jpg | the pies drawing, which came from the same two Bar photos | home and away games |
 | pies | Bar top with pie and roll and sausage | generated/2026-12-11-bg-bar-pies-ai.jpg | same two Bar photos | only when Greg asks for a post about the pies |
-| front | Frontage, striped wall and logo | generated/2026-12-11-bg-front-logo-ai.jpg (real logo placed on generated/2026-12-11-bg-front-ai.jpg) | refs/front-entrance-supplied-2026-12-10.jpg, refs/front-side-supplied-2026-12-10.jpg | Saturdays, home games |
+| front | Frontage, striped wall and logo | generated/2026-12-11-bg-front-angle-logo-ai.jpg (real logo placed on generated/2026-12-11-bg-front-angle-disc-ai.jpg) | refs/front-owner-google-listing-2026-04.jpg, the pub's own photo on its Google listing (Apr 2026), which Greg linked on 10 Dec | Saturdays, home games |
 | garden-evening | Beer garden, evening | generated/2026-12-13-final-e2b-beer-garden-plaques-ai.jpg | refs/beer-garden-empty-2026-10.jpg | Saturdays |
 | garden-golden | Beer garden, golden light | generated/2026-12-10-bg-garden-golden-ai.jpg | refs/beer-garden-empty-2026-10.jpg | Saturdays |
 | lounge-wide | Lounge, wide | generated/2026-12-10-bg-lounge-wide-v2-ai.jpg | refs/lounge-empty-wide-supplied-2026-12-10.jpg | Saturdays, home games |
@@ -55,3 +55,7 @@ The pie background is never picked automatically.
 A job with `"noLounge": true` keeps the Lounge backgrounds out and drops the Lounge from the footer.
 No new images are generated in a scheduled run. Only the files in the table are used.
 Lounge backgrounds are not to be used on League Cup final posts (13 Dec 2026).
+
+Frontage notes: the first, square-on frontage (generated/2026-12-11-bg-front-logo-ai.jpg) is superseded by the angled one drawn from the pub's own listing photo. The fascia lettering is left out (AI lettering garbles); the emblem on the wall is the pub's standard logo on a pale disc, where the real wall has a slightly different painted version. A draft with an AI-drawn emblem is in generated/rejected/.
+
+Seen on the pub's Google listing (10 Dec 2026), for future backgrounds: the beer garden has round blue tables printed with the Louden logo, patio heaters and umbrellas.
