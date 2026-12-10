@@ -39,13 +39,14 @@ const BACKGROUNDS = {
   'bar-pint':      { file: 'generated/2026-12-11-bg-bar-pint-v2-ai.jpg', pos: 'center top' },
   'pies':          { file: 'generated/2026-12-11-bg-bar-pies-ai.jpg', pos: 'center top' },
   'front':         { file: 'generated/2026-12-11-bg-front-angle-logo-v2-ai.jpg', pos: 'center top' },
+  'front-flat':    { file: 'generated/2026-12-11-bg-front-logo-v2-ai.jpg', pos: '100% 4%', size: '1242px auto' },
   'garden-evening':{ file: 'generated/2026-12-13-final-e2b-beer-garden-plaques-ai.jpg', pos: 'center top' },
   'garden-golden': { file: 'generated/2026-12-10-bg-garden-golden-ai.jpg', pos: 'center 92%' },
   'lounge-wide':   { file: 'generated/2026-12-10-bg-lounge-wide-v2-ai.jpg', pos: 'center bottom', lounge: true },
   'lounge-seats':  { file: 'generated/2026-12-10-bg-lounge-seats-ai.jpg', pos: 'center bottom', lounge: true },
 };
 const ROTATION = {
-  saturday: ['front', 'garden-golden', 'lounge-wide', 'bar-tables', 'garden-evening'],
+  saturday: ['front', 'garden-golden', 'lounge-wide', 'front-flat', 'bar-tables', 'garden-evening'],
   home:     ['bar-long', 'lounge-seats', 'front', 'bar-pint', 'lounge-wide'],
   away:     ['bar-long', 'lounge-seats', 'bar-tables', 'bar-pint'],
 };
