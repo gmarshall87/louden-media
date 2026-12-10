@@ -1,0 +1,10 @@
+{
+  "prompt": "Using the first attached photo of the outside of the building as the reference for what it really looks like, draw an illustration in exactly the flat screen-print style, palette and grain of the second attached image. Keep the same viewpoint and angle as the photo: standing on the tarmac near the left-hand end, looking along the front wall as it runs away to the right in correct perspective, every line of the wall straight. The wall is glossy royal blue. Along it are groups of vertical stripes exactly as in the photo: each group is a white stripe, a red stripe and a white stripe side by side, with wide plain blue gaps between the groups, the groups getting narrower and closer together with distance. At the left is the open doorway, a dark opening with a soft warm glow inside and the blue door folded back. Above the stripes a deep blue fascia band runs the length of the building with a thin dark roof edge above it; the fascia carries no lettering, only one small red lion rampant silhouette where the photo shows it. In front is an empty stretch of plain dark grey tarmac. On the wall, in the wide blue gap where the photo shows the pub's round emblem, draw only a plain flat disc in a paler blue-white with a thin white rim and nothing at all on it, sitting flat on the wall in the same perspective as the wall and about two thirds of the wall's height. The sky is a calm clear deep blue evening sky with no clouds, filling the top 38 percent of the picture with very little detail, because text will be placed there. No trees, no cars, no street furniture, no camera, no people. No text, no lettering, no signage anywhere. Do not add anything that is not in the photo.",
+  "references": [
+    "refs/front-owner-google-listing-2026-04.jpg",
+    "generated/2026-12-10-bg-lounge-seats-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-11-bg-front-angle-disc-ai.jpg",
+  "aspect_ratio": "4:5"
+}
