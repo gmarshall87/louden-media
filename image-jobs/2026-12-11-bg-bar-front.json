@@ -1,0 +1,11 @@
+{
+  "prompt": "Using the first two attached photos of the same bar room as the reference for what it really looks like, draw an illustration in exactly the flat screen-print style, palette and grain of the third attached image. The room: a long straight bar whose front is a row of white rectangular panels, each crossed corner to corner by royal blue beams forming an X, framed in royal blue, exactly as in the photos. The bar top is dark, almost black, not red. Behind it the back bar is royal blue and softly lit, with simple unlabelled bottle shapes and glasses, and a thin strip of blue light under the shelf. The floor is royal blue with a red band and a cream band running along the foot of the bar. The ceiling has deep red recessed panels edged in white coving, set between broad royal blue beams, with small round recessed downlights. There are no hanging lights, pendants or lampshades anywhere. A row of flat screens hangs on the dark wall above the bar; every screen glows a plain soft blue-white with nothing shown on it, and the wall between the screens is plain dark navy with no lettering. The view is the one in the first photo: standing on the floor a few steps back, looking along the bar at an angle so the bar runs from the lower left away to the right, with its white and blue X panels large and clear across the lower half of the picture. The ceiling is in evening shadow so the top 40 percent of the picture is calm, dark navy and deep red with very little detail, because text will be placed there; put the main detail in the lower half. Beer taps are plain chrome with no badges or pump clips. No people. No text, no lettering, no logos, no signage, no framed pictures. Do not add anything that is not in the photos.",
+  "references": [
+    "refs/bar-empty-long-supplied-2026-12-10.jpg",
+    "refs/bar-empty-tables-supplied-2026-12-10.jpg",
+    "generated/2026-12-10-bg-lounge-seats-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-11-bg-bar-front-ai.jpg",
+  "aspect_ratio": "4:5"
+}

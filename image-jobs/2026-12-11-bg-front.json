@@ -1,0 +1,11 @@
+{
+  "prompt": "Using the first two attached photos of the outside of the same building as the reference for what it really looks like, draw an illustration in exactly the flat screen-print style, palette and grain of the third attached image. The view is straight on to the front wall of a long, low, flat-roofed single-storey building at dusk. The wall is glossy royal blue with groups of vertical stripes: a white stripe, a red stripe, a white stripe, repeated along the wall with wide blue gaps between the groups, exactly as in the photos. In the middle of the wall, between two groups of stripes, is one plain flat disc in a slightly lighter blue with a thin white rim and nothing on it, about a third of the height of the wall. A plain deep blue fascia band runs along the top of the wall with no lettering. At the far left is the open doorway, a dark opening with a warm glow inside. In front is an empty stretch of dark tarmac with a few cracks, lit by a soft pool of light from the building. The sky is a calm deep navy dusk with no clouds worth noticing, and it fills the top 40 percent of the picture with very little detail, because text will be placed there. No trees, no cars, no street furniture, no people. No text, no lettering, no logos, no signage. Do not add anything that is not in the photos.",
+  "references": [
+    "refs/front-entrance-supplied-2026-12-10.jpg",
+    "refs/front-side-supplied-2026-12-10.jpg",
+    "generated/2026-12-10-bg-lounge-seats-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-11-bg-front-ai.jpg",
+  "aspect_ratio": "4:5"
+}

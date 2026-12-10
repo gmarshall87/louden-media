@@ -1,0 +1,11 @@
+{
+  "prompt": "Using the first two attached photos of the same bar room as the reference for what it really looks like, draw an illustration in exactly the flat screen-print style, palette and grain of the third attached image. The room: a long straight bar whose front is a row of white rectangular panels, each crossed corner to corner by royal blue beams forming an X, framed in royal blue, exactly as in the photos. The bar top is dark, almost black, not red. Behind it the back bar is royal blue and softly lit, with simple unlabelled bottle shapes and glasses, and a thin strip of blue light under the shelf. The floor is royal blue with a red band and a cream band running along the foot of the bar. The ceiling has deep red recessed panels edged in white coving, set between broad royal blue beams, with small round recessed downlights. There are no hanging lights, pendants or lampshades anywhere. A row of flat screens hangs on the dark wall above the bar; every screen glows a plain soft blue-white with nothing shown on it, and the wall between the screens is plain dark navy with no lettering. The view is from the floor right in front of the bar, slightly low, looking along it: the white and blue X panels of the bar front fill the lower third, the dark bar top runs across above them, and on the bar top near the front stands one single pint of lager with a modest head. A few plain chrome taps stand further along the bar. The ceiling is in evening shadow so the top 40 percent of the picture is calm, dark navy and deep red with very little detail, because text will be placed there; put the main detail in the lower half. Beer taps are plain chrome with no badges or pump clips. No people. No text, no lettering, no logos, no signage, no framed pictures. Do not add anything that is not in the photos.",
+  "references": [
+    "refs/bar-empty-long-supplied-2026-12-10.jpg",
+    "refs/bar-empty-tables-supplied-2026-12-10.jpg",
+    "generated/2026-12-10-bg-lounge-seats-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-11-bg-bar-pint-ai.jpg",
+  "aspect_ratio": "4:5"
+}
