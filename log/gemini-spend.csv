@@ -31,3 +31,5 @@ date_utc,job,model,status,output,est_usd
 2026-12-10 23:29,2026-12-11-bg-bar-long-angle.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-11-bg-bar-long-angle-ai.jpg,0.067
 2026-12-10 23:30,2026-12-11-bg-bar-long-flat.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-11-bg-bar-long-flat-ai.jpg,0.067
 2026-12-10 23:31,2026-12-11-bg-bar-pint-v2.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-11-bg-bar-pint-v2-ai.jpg,0.067
+2026-12-10 23:40,2026-12-11-bg-front-angle-disc.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-11-bg-front-angle-disc-ai.jpg,0.067
+2026-12-10 23:40,2026-12-11-bg-front-angle-emblem.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-11-bg-front-angle-emblem-ai.jpg,0.067

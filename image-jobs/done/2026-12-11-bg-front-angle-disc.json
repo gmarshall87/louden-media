@@ -6,5 +6,11 @@
   ],
   "mode": "illustration",
   "output": "generated/2026-12-11-bg-front-angle-disc-ai.jpg",
-  "aspect_ratio": "4:5"
+  "aspect_ratio": "4:5",
+  "result": {
+    "status": "ok",
+    "model": "gemini-3.1-flash-image-preview",
+    "output": "generated/2026-12-11-bg-front-angle-disc-ai.jpg",
+    "url": "https://raw.githubusercontent.com/gmarshall87/louden-media/main/generated/2026-12-11-bg-front-angle-disc-ai.jpg"
+  }
 }
