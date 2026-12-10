@@ -10,7 +10,7 @@ The Bar and frontage set was redrawn on 11 Dec 2026 from Bar and frontage photos
 |---|---|---|---|---|
 | bar-long | Bar, long view | generated/2026-12-11-bg-bar-long-ai.jpg (cropped from generated/2026-12-11-bg-bar-long-angle-ai.jpg to drop an invented floor shape) | refs/bar-empty-long-supplied-2026-12-10.jpg, refs/bar-empty-tables-supplied-2026-12-10.jpg | home and away games |
 | bar-tables | Bar, tables and chairs | generated/2026-12-11-bg-bar-tables-ai.jpg | same two Bar photos | away games, Saturdays |
-| bar-pint | Bar top with a pint | generated/2026-12-11-bg-bar-pint-ai.jpg | same two Bar photos | home and away games |
+| bar-pint | Bar top with a pint | generated/2026-12-11-bg-bar-pint-v2-ai.jpg | the pies drawing, which came from the same two Bar photos | home and away games |
 | pies | Bar top with pie and roll and sausage | generated/2026-12-11-bg-bar-pies-ai.jpg | same two Bar photos | only when Greg asks for a post about the pies |
 | front | Frontage, striped wall and logo | generated/2026-12-11-bg-front-logo-ai.jpg (real logo placed on generated/2026-12-11-bg-front-ai.jpg) | refs/front-entrance-supplied-2026-12-10.jpg, refs/front-side-supplied-2026-12-10.jpg | Saturdays, home games |
 | garden-evening | Beer garden, evening | generated/2026-12-13-final-e2b-beer-garden-plaques-ai.jpg | refs/beer-garden-empty-2026-10.jpg | Saturdays |
@@ -23,6 +23,10 @@ The Bar and frontage set was redrawn on 11 Dec 2026 from Bar and frontage photos
 What the real Bar has, and the new illustrations keep: one long straight bar; a bar front of white panels crossed by blue X beams; a dark bar top; a blue back bar with a strip of blue light; a row of screens above the bar; red ceiling panels with white coving between blue beams; recessed downlights only; a blue floor with red and cream bands along the bar; white tables with red and gold chairs.
 
 Left out on purpose: the lettering between the screens and the song line above the back bar (AI lettering garbles), the framed pictures and the portrait panel at the end of the bar (no people or player images), and anything on the screens.
+
+## Bar must read as one straight run
+
+Greg, 10 Dec 2026: the bar does not turn a corner, and it must look straight and parallel for its full length. Drafts where it bent, kinked or turned a corner are in generated/rejected/. Check every new Bar image for this before use.
 
 ## Superseded on 11 Dec 2026: do not use for new graphics
 

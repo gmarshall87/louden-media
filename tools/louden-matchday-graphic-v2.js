@@ -36,7 +36,7 @@ const BACKGROUNDS = {
   // Bar and frontage: redrawn 11 Dec 2026 from the real Bar and frontage photos Greg supplied.
   'bar-long':      { file: 'generated/2026-12-11-bg-bar-long-ai.jpg', pos: 'center top' },
   'bar-tables':    { file: 'generated/2026-12-11-bg-bar-tables-ai.jpg', pos: 'center bottom' },
-  'bar-pint':      { file: 'generated/2026-12-11-bg-bar-pint-ai.jpg', pos: 'center top' },
+  'bar-pint':      { file: 'generated/2026-12-11-bg-bar-pint-v2-ai.jpg', pos: 'center top' },
   'pies':          { file: 'generated/2026-12-11-bg-bar-pies-ai.jpg', pos: 'center top' },
   'front':         { file: 'generated/2026-12-11-bg-front-logo-ai.jpg', pos: '100% 6%', size: '1242px auto' },
   'garden-evening':{ file: 'generated/2026-12-13-final-e2b-beer-garden-plaques-ai.jpg', pos: 'center top' },
