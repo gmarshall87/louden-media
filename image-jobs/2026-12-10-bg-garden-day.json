@@ -1,0 +1,10 @@
+{
+  "prompt": "Make a new version of the second attached image, keeping its exact screen-print illustration style and grain, faithful to the real beer garden in the first attached photo. Show the same space from a few steps to the side, looking along the row of tall royal blue poseur tables, in bright cold winter daylight rather than evening, so the blues are lighter and crisper. Keep the dark slatted roof, the black block walls, the small round recessed downlights, and the two round wall plaques as plain cream discs with a thin gold rim and nothing on them. The wall screen glows a plain soft blue. Do not add anything that is not in the photo. No people. No text, no logos, no signage. Keep the top 45 percent of the picture calm dark navy with very little detail, because text will be placed there, and put the main detail in the lower half.",
+  "references": [
+    "refs/beer-garden-empty-2026-10.jpg",
+    "generated/2026-12-13-final-e2-beer-garden-illustration-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-garden-day-ai.jpg",
+  "aspect_ratio": "4:5"
+}

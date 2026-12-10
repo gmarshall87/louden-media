@@ -1,0 +1,9 @@
+{
+  "prompt": "A new illustration in exactly the same flat screen-print style, palette and grain as the attached image, set in the same pub bar. A close view along the long red-topped bar from one end, with a row of plain chrome beer taps with no badges or pump clips, the dark navy back bar behind, and one pint of lager standing on the bar towards the lower right. No people. No text, no logos, no signage. Keep the top 45 percent of the picture calm dark navy with very little detail, because text will be placed there, and put the main detail in the lower half.",
+  "references": [
+    "generated/2026-12-13-final-e3-bar-table-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-bar-taps-ai.jpg",
+  "aspect_ratio": "4:5"
+}

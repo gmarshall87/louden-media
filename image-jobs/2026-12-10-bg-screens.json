@@ -1,0 +1,9 @@
+{
+  "prompt": "A new illustration in exactly the same flat screen-print style, palette and grain as the attached image, inside the same pub. A view of a dark navy wall with two large wall-mounted television screens side by side, each glowing a plain soft blue-white with nothing shown on them, above a band of the same cross-pattern wall panelling seen in the attached image. In the lower third, two tall round tables with plain royal blue tops, nothing printed on them, and a few plain high stools. No people. No text, no logos, no signage. Keep the top 45 percent of the picture calm dark navy with very little detail, because text will be placed there, and put the main detail in the lower half.",
+  "references": [
+    "generated/2026-12-13-final-e3-bar-table-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-10-bg-screens-ai.jpg",
+  "aspect_ratio": "4:5"
+}
