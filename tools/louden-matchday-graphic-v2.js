@@ -38,7 +38,7 @@ const BACKGROUNDS = {
   'bar-tables':    { file: 'generated/2026-12-11-bg-bar-tables-ai.jpg', pos: 'center bottom' },
   'bar-pint':      { file: 'generated/2026-12-11-bg-bar-pint-v2-ai.jpg', pos: 'center top' },
   'pies':          { file: 'generated/2026-12-11-bg-bar-pies-ai.jpg', pos: 'center top' },
-  'front':         { file: 'generated/2026-12-11-bg-front-angle-logo-ai.jpg', pos: 'center top' },
+  'front':         { file: 'generated/2026-12-11-bg-front-angle-logo-v2-ai.jpg', pos: 'center top' },
   'garden-evening':{ file: 'generated/2026-12-13-final-e2b-beer-garden-plaques-ai.jpg', pos: 'center top' },
   'garden-golden': { file: 'generated/2026-12-10-bg-garden-golden-ai.jpg', pos: 'center 92%' },
   'lounge-wide':   { file: 'generated/2026-12-10-bg-lounge-wide-v2-ai.jpg', pos: 'center bottom', lounge: true },
