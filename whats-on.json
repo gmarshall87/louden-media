@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:26:09Z",
+  "updated": "2026-12-14T07:38:38Z",
   "items": [
     {
       "date": "2026-11-24",
@@ -115,6 +115,19 @@
       "tv": "",
       "note": "",
       "status": "confirmed",
+      "link": "",
+      "linkText": ""
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "away",
+      "title": "Dundee United v Rangers",
+      "where": "Tannadice",
+      "kickoff": "",
+      "open": "11am",
+      "tv": "",
+      "note": "",
+      "status": "provisional",
       "link": "",
       "linkText": ""
     }
