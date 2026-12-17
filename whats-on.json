@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:38:38Z",
+  "updated": "2026-12-17T07:38:49Z",
   "items": [
     {
       "date": "2026-11-24",
@@ -123,11 +123,24 @@
       "kind": "away",
       "title": "Dundee United v Rangers",
       "where": "Tannadice",
-      "kickoff": "",
+      "kickoff": "5.30pm",
       "open": "11am",
-      "tv": "",
+      "tv": "Sky Sports Football",
       "note": "",
-      "status": "provisional",
+      "status": "confirmed",
+      "link": "",
+      "linkText": ""
+    },
+    {
+      "date": "2027-01-13",
+      "kind": "away",
+      "title": "St Johnstone v Rangers",
+      "where": "McDiarmid Park",
+      "kickoff": "8pm",
+      "open": "5pm",
+      "tv": "Sky Sports Football",
+      "note": "",
+      "status": "confirmed",
       "link": "",
       "linkText": ""
     }
