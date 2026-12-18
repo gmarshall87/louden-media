@@ -33,3 +33,12 @@ date_utc,job,model,status,output,est_usd
 2026-12-10 23:31,2026-12-11-bg-bar-pint-v2.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-11-bg-bar-pint-v2-ai.jpg,0.067
 2026-12-10 23:40,2026-12-11-bg-front-angle-disc.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-11-bg-front-angle-disc-ai.jpg,0.067
 2026-12-10 23:40,2026-12-11-bg-front-angle-emblem.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-11-bg-front-angle-emblem-ai.jpg,0.067
+2026-12-18 20:18,private:2026-12-18-allison.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 20:18,private:2026-12-18-calvin.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 20:18,private:2026-12-18-cone.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 20:18,private:2026-12-18-greg.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 20:18,private:2026-12-18-jackie.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 20:19,private:2026-12-18-john.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 20:19,private:2026-12-18-robot.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 20:19,private:2026-12-18-rosette.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 20:19,private:2026-12-18-scott.json,gemini-3.1-flash-image-preview,ok,(private),0.067
