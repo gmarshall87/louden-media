@@ -1,0 +1,7 @@
+{
+  "name": "bg-studio-ai",
+  "result": {
+    "status": "ok",
+    "model": "gemini-3.1-flash-image-preview"
+  }
+}
