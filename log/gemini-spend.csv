@@ -42,3 +42,10 @@ date_utc,job,model,status,output,est_usd
 2026-12-18 20:19,private:2026-12-18-robot.json,gemini-3.1-flash-image-preview,ok,(private),0.067
 2026-12-18 20:19,private:2026-12-18-rosette.json,gemini-3.1-flash-image-preview,ok,(private),0.067
 2026-12-18 20:19,private:2026-12-18-scott.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 21:06,private:2026-12-18-allison-v2.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 21:06,private:2026-12-18-calvin-v2.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 21:06,private:2026-12-18-greg-v2.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 21:06,private:2026-12-18-jackie-v2.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 21:06,private:2026-12-18-john-v2.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 21:06,private:2026-12-18-mhairi-v2.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-18 21:06,private:2026-12-18-scott-v2.json,gemini-3.1-flash-image-preview,ok,(private),0.067
