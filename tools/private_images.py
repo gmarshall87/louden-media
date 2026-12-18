@@ -44,23 +44,12 @@ def main():
     DONE.mkdir(parents=True, exist_ok=True); OUT.mkdir(exist_ok=True)
     refdir = pathlib.Path(os.environ.get("REF_DIR", ROOT / "private-refs"))
     failed = 0
-    for path in sorted(JOBS.glob("*.json")):
+    from concurrent.futures import ThreadPoolExecutor
+    paths = sorted(JOBS.glob("*.json"))
+    with ThreadPoolExecutor(4) as ex:
+        outcomes = list(ex.map(lambda p: (p, run_one(p, key, refdir)), paths))
+    for path, result in outcomes:
         job = json.loads(path.read_text())
-        refs = [(refdir / r).read_bytes() for r in job.get("references", [])]
-        result = {"status": "failed", "errors": []}
-        for model in ([job["model"]] if job.get("model") else MODELS):
-            try:
-                raw = call(model, job["prompt"], job.get("aspect_ratio"), key, refs)
-                (OUT / f"{job['name']}.png").write_bytes(raw)
-                result = {"status": "ok", "model": model}
-                break
-            except urllib.error.HTTPError as e:
-                result["errors"].append(f"{model}: HTTP {e.code} {e.read().decode(errors='replace')[:200]}")
-                if e.code not in (400, 404):
-                    break
-            except Exception as e:  # noqa: BLE001
-                result["errors"].append(f"{model}: {e}")
-                break
         new = not SPEND_LOG.exists()
         with SPEND_LOG.open("a") as f:
             if new:
@@ -73,6 +62,26 @@ def main():
         failed += result["status"] != "ok"
     if failed:
         print(f"{failed} job(s) failed")
+
+
+def run_one(path, key, refdir):
+    job = json.loads(path.read_text())
+    refs = [(refdir / r).read_bytes() for r in job.get("references", [])]
+    result = {"status": "failed", "errors": []}
+    for model in ([job["model"]] if job.get("model") else MODELS):
+        try:
+            raw = call(model, job["prompt"], job.get("aspect_ratio"), key, refs)
+            (OUT / f"{job['name']}.png").write_bytes(raw)
+            result = {"status": "ok", "model": model}
+            break
+        except urllib.error.HTTPError as e:
+            result["errors"].append(f"{model}: HTTP {e.code} {e.read().decode(errors='replace')[:200]}")
+            if e.code not in (400, 404):
+                break
+        except Exception as e:  # noqa: BLE001
+            result["errors"].append(f"{model}: {e}")
+            break
+    return result
 
 
 if __name__ == "__main__":

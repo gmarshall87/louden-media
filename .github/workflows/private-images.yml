@@ -17,14 +17,27 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Unlock reference images
+        env:
+          PRIVATE_REFS_KEY: ${{ secrets.PRIVATE_REFS_KEY }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/refs"
+          cp private-refs/*.png "$RUNNER_TEMP/refs/" 2>/dev/null || true
+          for f in private-refs/*.enc; do
+            [ -e "$f" ] || continue
+            printf '%s' "$PRIVATE_REFS_KEY" > "$RUNNER_TEMP/k"
+            openssl enc -d -aes-256-cbc -pbkdf2 -pass file:"$RUNNER_TEMP/k" -in "$f" -out "$RUNNER_TEMP/refs/$(basename "$f" .enc)"
+          done
+          rm -f "$RUNNER_TEMP/k"
       - name: Generate images
         env:
+          REF_DIR: ${{ runner.temp }}/refs
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python tools/private_images.py
       - name: Encrypt results

@@ -1,0 +1,8 @@
+{
+  "name": "calvin-panic-ai",
+  "prompt": "Using the attached character as the exact reference, keeping the same face, hair, build, clothes, colours and 3D animated film art style, render the same character full body, head to toe, in a new pose: facing the viewer, both hands clutching the sides of the head in panic, wide eyes, open worried mouth, a bead of sweat on the forehead. Soft studio lighting with a gentle rim light. Completely flat, solid, evenly lit pure magenta background (hex FF00FF), no floor, no ground shadow, no scenery, no text, no logos, no green anywhere.",
+  "references": [
+    "ref-01.png"
+  ],
+  "aspect_ratio": "3:4"
+}

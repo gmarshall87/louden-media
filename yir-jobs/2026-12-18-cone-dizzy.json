@@ -1,0 +1,8 @@
+{
+  "name": "cone-dizzy-ai",
+  "prompt": "Using the attached villain traffic cone as the exact reference, same cracked weathered orange plastic, same art style, render it defeated: tumbling sideways through the air, tilted at an angle, dizzy spiral eyes, mouth agape in shock, a few cartoon stars around its tip. Completely flat, solid pure magenta background (hex FF00FF), no floor, no scenery, no text, no green.",
+  "references": [
+    "ref-09.png"
+  ],
+  "aspect_ratio": "3:4"
+}
