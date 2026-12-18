@@ -34,19 +34,16 @@ jobs:
             openssl cms -encrypt -binary -aes256 -in private-out.zip -outform DER -out results.enc tools/private-jobs-cert.pem
             rm -rf private-out private-out.zip
           fi
-      - uses: actions/upload-artifact@v4
-        with:
-          name: results
-          path: results.enc
-          retention-days: 3
-          if-no-files-found: ignore
+      - name: Keep the encrypted results
+        run: |
+          if [ -f results.enc ]; then mkdir -p private-results/${{ github.run_id }} && mv results.enc private-results/${{ github.run_id }}/; fi
       - name: Record job outcomes
         if: always()
         run: |
-          rm -rf private-out private-out.zip results.enc
+          rm -rf private-out private-out.zip
           git config user.name "louden-images-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A yir-jobs log
+          git add -A yir-jobs log private-results
           git diff --cached --quiet || git commit -m "Private images: job outcomes"
           git pull --rebase origin main
           git push
