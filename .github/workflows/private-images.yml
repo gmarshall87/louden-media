@@ -1,0 +1,52 @@
+name: Private images
+
+# Non-Louden image jobs. Results are encrypted and uploaded as an artifact, never committed.
+on:
+  push:
+    branches: [main]
+    paths: ["yir-jobs/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gemini-images
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate images
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/private_images.py
+      - name: Encrypt results
+        run: |
+          if [ -d private-out ] && [ -n "$(ls -A private-out)" ]; then
+            zip -qr private-out.zip private-out
+            openssl cms -encrypt -binary -aes256 -in private-out.zip -outform DER -out results.enc tools/private-jobs-cert.pem
+            rm -rf private-out private-out.zip
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: results.enc
+          retention-days: 3
+          if-no-files-found: ignore
+      - name: Record job outcomes
+        if: always()
+        run: |
+          rm -rf private-out private-out.zip results.enc
+          git config user.name "louden-images-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A yir-jobs log
+          git diff --cached --quiet || git commit -m "Private images: job outcomes"
+          git pull --rebase origin main
+          git push
