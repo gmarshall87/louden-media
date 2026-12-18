@@ -1,0 +1,7 @@
+{
+  "name": "greg-v3-ai",
+  "result": {
+    "status": "ok",
+    "model": "gemini-3.1-flash-image-preview"
+  }
+}
