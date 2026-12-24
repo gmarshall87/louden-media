@@ -1,0 +1,7 @@
+{
+  "prompt": "Make a winter night version of the attached illustration, keeping its exact screen-print illustration style, building, striped wall, windows, doors and the plain blank disc on the wall exactly as they are. Changes only: it is a calm snowy night, with light snow falling, a thin layer of snow on the pavement, window ledges and roof edge, and a warm glow from the windows. Do not add any decorations, lights, wreaths, trees, signs, text or people. Keep the top 35 percent a calm dark navy sky for text. No green anywhere.",
+  "mode": "illustration",
+  "references": ["generated/2026-12-11-bg-front-angle-disc-ai.jpg"],
+  "output": "generated/2026-12-24-xmas-front-snow-ai.jpg",
+  "aspect_ratio": "4:5"
+}
