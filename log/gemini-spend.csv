@@ -101,3 +101,5 @@ date_utc,job,model,status,output,est_usd
 2026-12-18 21:17,private:2026-12-18-scott-shrug.json,gemini-3.1-flash-image-preview,ok,(private),0.067
 2026-12-18 21:17,private:2026-12-18-scott-stroll.json,gemini-3.1-flash-image-preview,ok,(private),0.067
 2026-12-18 21:17,private:2026-12-18-scott-wave.json,gemini-3.1-flash-image-preview,ok,(private),0.067
+2026-12-24 15:58,2026-12-24-xmas-a-navy-snow.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-24-xmas-navy-snow-ai.jpg,0.067
+2026-12-24 15:59,2026-12-24-xmas-b-front-snow.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-24-xmas-front-snow-ai.jpg,0.067
