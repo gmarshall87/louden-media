@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:38:33Z",
+  "updated": "2026-12-28T07:38:15Z",
   "items": [
     {
       "date": "2026-11-24",
@@ -152,6 +152,19 @@
       "kickoff": "1pm",
       "open": "11am",
       "tv": "Premier Sports",
+      "note": "",
+      "status": "confirmed",
+      "link": "",
+      "linkText": ""
+    },
+    {
+      "date": "2027-01-23",
+      "kind": "home",
+      "title": "Rangers v St Johnstone",
+      "where": "Ibrox",
+      "kickoff": "3pm",
+      "open": "11am",
+      "tv": "",
       "note": "",
       "status": "confirmed",
       "link": "",
