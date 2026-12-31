@@ -1,0 +1,9 @@
+{
+  "prompt": "Illustrate a group of about a dozen football supporters singing together inside this real pub Bar, which is shown in the first attached illustration: blue beams and ceiling, red ceiling panels with white coving, blue back wall with small framed pictures left as plain pale rectangles. We are standing just behind the group. In front of us, largest in the picture, a broad man in a dark navy padded jacket seen from directly behind has both arms thrown up in a wide V and his head tilted back; beside him another has an arm round a friend's shoulders; further forward more people with raised fists and one striped red, white and blue scarf held stretched overhead. Everyone is an invented, generic adult aged 35 to 60, seen from behind or turned away, drawn with simple flat shapes and no facial features visible. Plain clothes in navy, blue, grey, white and red with no badges. No drinks, no glasses, no bottles. The people fill the lower 55 percent; the top 40 percent is the dark blue ceiling with little detail, for text. Draw it in exactly the flat screen-print illustration style, palette and gentle grain of the last attached image: bold simple shapes, deep navy, royal blue, red, white and a little warm cream light. No text, no lettering, no signage anywhere.",
+  "references": [
+    "generated/2026-12-11-bg-bar-long-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-31-bg-bar-singing-ai.jpg",
+  "aspect_ratio": "4:5"
+}
