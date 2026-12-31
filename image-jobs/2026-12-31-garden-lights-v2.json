@@ -1,0 +1,10 @@
+{
+  "prompt": "Draw a pub beer garden late at night, in exactly the flat illustration style, palette, grain and way of drawing people of the last attached image. The first attached photo shows the real place: a dark navy night sky criss-crossed by many strings of small white fairy lights running away from us in gentle curves, one tall closed pale grey patio umbrella right of centre, and the blue-lit edge of the covered roof with small round downlights on the left and along the back. Below the lights stand about ten football supporters singing, seen from behind: arms up, arms round shoulders, one striped red, white and blue scarf stretched overhead, one blue and red bobble hat. All are invented, generic adults aged 35 to 60, turned away from us, simple flat shapes, no facial features visible, plain winter jackets in navy, royal blue, grey and red with no badges. No drinks, glasses or bottles. It is night: no sunlight and no yellow light on the ground, only soft cool light from the fairy lights. No screens, no Christmas decorations. People fill the lower 50 percent. The top 40 percent is dark navy sky with the fairy lights small and sparse there, for text. No text, no lettering, no signage anywhere.",
+  "references": [
+    "refs/beer-garden-lights-video-still-2026-12-31.jpg",
+    "generated/2026-12-31-bg-bar-singing-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-31-bg-garden-lights-v2-ai.jpg",
+  "aspect_ratio": "4:5"
+}
