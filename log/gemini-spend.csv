@@ -109,3 +109,4 @@ date_utc,job,model,status,output,est_usd
 2026-12-31 22:09,2026-12-31-garden-singing.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-31-bg-garden-singing-ai.jpg,0.067
 2026-12-31 22:09,2026-12-31-metal-sign.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-31-bg-metal-sign-ai.jpg,0.067
 2026-12-31 22:11,2026-12-31-garden-lights-v2.json,gemini-3.1-flash-image-preview,ok,generated/2026-12-31-bg-garden-lights-v2-ai.jpg,0.067
+2026-12-31 22:07,4 jobs run twice (first results lost when saving),gemini-3.1-flash-image-preview,ok,(lost),0.268

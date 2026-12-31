@@ -1,0 +1,15 @@
+// Louden illustrated posters (Gemini backgrounds, real crest). LOUDEN_REPO=<clone> node illus.js <outDir>
+const {chromium}=require('playwright'),fs=require('fs');const R=process.env.LOUDEN_REPO+'/',OUT=process.argv[2];
+const u=(p,m)=>`data:${m};base64,`+fs.readFileSync(p).toString('base64'),f=p=>u(__dirname+'/node_modules/@fontsource/'+p,'font/woff2');
+const logo=u(R+'tools/logo_crop.png','image/png');
+const J=[['1-cant-miss-it','front-wall-logo','The Louden, Ibrox','CAN’T MISS IT',18],['2-our-kind-of-choir','bar-singing','Inside The Louden','OUR KIND<br>OF CHOIR',0],['3-under-the-lights','garden-lights-v2','The beer garden','UNDER THE LIGHTS',0],['4-more-than-a-pub','metal-sign-logo','The Louden','MORE THAN A PUB',0]];
+const html=([n,bg,s,h,off])=>`<style>@font-face{font-family:A;src:url(${f('anton/files/anton-latin-400-normal.woff2')})}@font-face{font-family:O;src:url(${f('oswald/files/oswald-latin-500-normal.woff2')})}@font-face{font-family:P;src:url(${f('permanent-marker/files/permanent-marker-latin-400-normal.woff2')})}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden;background:#f3f0e8;position:relative}
+.t{position:absolute;inset:0 0 200px;overflow:hidden;background:url(${u(R+'generated/2026-12-31-bg-'+bg+'-ai.jpg','image/jpeg')}) 0 -${off}px/1080px auto}
+.g{position:absolute;inset:0;background:linear-gradient(rgba(10,26,66,.6),rgba(10,26,66,.35) 24%,rgba(10,26,66,0) 40%)}
+.str{position:absolute;width:700px;height:190px;left:-430px;top:-55px;transform:rotate(-45deg);background:repeating-linear-gradient(90deg,#2a5fd6 0 40px,#f3f0e8 40px 54px,#c8102e 54px 62px,#f3f0e8 62px 76px)}
+.s{position:absolute;top:32px;width:100%;text-align:center;font:56px P;color:#ff4a5c;transform:rotate(-2.5deg)}
+.h{position:absolute;top:108px;width:100%;text-align:center;font:150px/1.02 A;color:#fff;letter-spacing:2px;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.f{position:absolute;left:0;right:0;bottom:0;height:200px;border-top:10px solid #c8102e;background:#f3f0e8;display:flex;align-items:center;gap:40px;padding:0 60px}.f img{height:164px}.a{font:56px A;color:#10285e;letter-spacing:1px}.b{font:33px O;color:#2b58a8;letter-spacing:3px;margin-top:4px}</style>
+<div class=t><div class=g></div><div class=str></div><div class=s>${s}</div><div class=h><span id=h style="display:inline-block;white-space:nowrap">${h}</span></div></div><div class=f><img src="${logo}"><div><div class=a>BAR · LOUNGE · BEER GARDEN</div><div class=b>WALK-INS ONLY · 18+</div></div></div>`;
+(async()=>{fs.mkdirSync(OUT,{recursive:true});const b=await chromium.launch();await Promise.all(J.map(async j=>{const p=await b.newPage({viewport:{width:1080,height:1350}});await p.setContent(html(j));await p.evaluate(()=>document.fonts.ready);await p.evaluate(()=>{const e=document.getElementById('h');let z=e.innerHTML.includes('<br')?150:190;for(e.parentElement.style.fontSize=z+'px';e.offsetWidth>960;)e.parentElement.style.fontSize=(z-=3)+'px'});await p.screenshot({path:`${OUT}/${j[0]}.jpg`,type:'jpeg',quality:93})}));await b.close()})();
