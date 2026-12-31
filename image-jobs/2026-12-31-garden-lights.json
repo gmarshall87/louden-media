@@ -1,0 +1,10 @@
+{
+  "prompt": "The first attached photo shows the sky above a real pub beer garden at night: many strings of small white fairy lights running in gentle curves from side to side under a dark navy sky, a closed grey patio umbrella standing upright, and the blue-lit edge of the covered roof. Illustrate that beer garden at night: rows of small white fairy lights sweeping across the picture in perspective, one tall closed pale grey umbrella right of centre, the blue roof edge with small round downlights and royal blue posts along the back, a few tall round royal blue tables standing empty on dark ground in the lower part. Keep the top 45 percent mostly dark navy sky with only two or three light strings, because text will be placed there. No people, no Christmas decorations, no screens. Draw it in exactly the flat screen-print illustration style, palette and gentle grain of the last attached image: bold simple shapes, deep navy, royal blue, red, white and a little warm cream light. No text, no lettering, no signage anywhere.",
+  "references": [
+    "refs/beer-garden-lights-video-still-2026-12-31.jpg",
+    "generated/2026-12-13-final-e2-beer-garden-illustration-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-31-bg-garden-lights-ai.jpg",
+  "aspect_ratio": "4:5"
+}

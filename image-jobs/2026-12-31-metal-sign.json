@@ -1,0 +1,10 @@
+{
+  "prompt": "The first attached photo shows a real round brushed-steel pub sign fixed to a black painted block wall, lit from above by two warm spotlights. Illustrate it: a large round brushed-steel disc seen straight on, a perfect circle, centred left to right, its centre at 62 percent of the way down the picture, its width 62 percent of the picture width, with a thin darker rim and four small fixing bolts. The disc is completely plain, with only a soft diagonal sheen and nothing at all on it. Behind it the near-black navy painted block wall with simple mortar lines. Warm cream light falls from two small spotlights at the top corners, making soft cones on the wall, and a thin warm glow edges the disc. The top 35 percent of the picture stays dark and simple for text. No people. Draw it in exactly the flat screen-print illustration style, palette and gentle grain of the last attached image: bold simple shapes, deep navy, royal blue, red, white and a little warm cream light. No text, no lettering, no signage anywhere.",
+  "references": [
+    "refs/metal-sign-video-still-2026-12-31.jpg",
+    "generated/2026-12-11-bg-front-angle-disc-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-31-bg-metal-sign-ai.jpg",
+  "aspect_ratio": "4:5"
+}

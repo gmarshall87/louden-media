@@ -1,0 +1,10 @@
+{
+  "prompt": "Using the first attached photo for what the real covered beer garden looks like, illustrate it with a small group of six or seven football supporters singing together, all seen from behind as simple flat silhouettes in navy and royal blue with a warm rim of light, arms raised or round each other's shoulders, a couple wearing plain red, white and blue striped scarves held up. They stand in the lower half of the picture, grown men and women clearly over 30 by build and dress, wearing plain winter jackets with no badges. No faces visible at all, no drinks, no glasses. The dark slatted roof and black walls behind them stay simple. Keep the top 45 percent of the picture calm dark navy roof with little detail, for text. Draw it in exactly the flat screen-print illustration style, palette and gentle grain of the last attached image: bold simple shapes, deep navy, royal blue, red, white and a little warm cream light. No text, no lettering, no signage anywhere.",
+  "references": [
+    "refs/beer-garden-empty-2026-10.jpg",
+    "generated/2026-12-13-final-e2-beer-garden-illustration-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-31-bg-garden-singing-ai.jpg",
+  "aspect_ratio": "4:5"
+}

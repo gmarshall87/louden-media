@@ -1,0 +1,10 @@
+{
+  "prompt": "The first attached photo shows the outside of a real pub. Illustrate it from exactly the same viewpoint: the low flat-roofed building seen from its left corner, the narrow white side wall on the left, the long royal blue front wall running away to the right in correct perspective with every edge straight. On the front wall draw the groups of vertical stripes exactly where the photo has them: each group is white, red, white side by side with wide plain blue gaps between, getting narrower and closer with distance. The plain blue fascia band above the stripes carries no lettering. Where the photo shows the pub's emblem, draw only a plain flat pale blue-white disc with a thin white rim and nothing on it, lying flat on the wall in the wall's perspective, about three quarters of the wall's height. Plain dark grey tarmac in front. The sky is a calm deep blue evening sky with no clouds and no detail, filling the top 45 percent of the picture, because text will be placed there. Leave out the lamp post, street sign, camera, trees, cars and people. Do not add anything that is not in the photo. Draw it in exactly the flat screen-print illustration style, palette and gentle grain of the last attached image: bold simple shapes, deep navy, royal blue, red, white and a little warm cream light. No text, no lettering, no signage anywhere.",
+  "references": [
+    "refs/front-wall-video-still-2026-12-31.jpg",
+    "generated/2026-12-11-bg-front-angle-disc-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2026-12-31-bg-front-wall-ai.jpg",
+  "aspect_ratio": "4:5"
+}
