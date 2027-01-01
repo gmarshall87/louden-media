@@ -1,0 +1,9 @@
+{
+  "prompt": "Edit the attached illustration. Keep the composition, the line of people seen from behind, their poses, the raised scarves, the ceiling, the long straight bar with X panels, the floor and the flat screen-print style and grain exactly as they are. Change only these things. One: recolour every brown, olive, khaki or tan coat, jacket and waistcoat to navy, charcoal grey, royal blue or deep red, so there is no green, olive or brown clothing anywhere. Two: the bright rectangles on the upper wall behind the scarves are gone: that wall above the bar falls into smooth deep navy shadow with a soft warm cream glow low down behind the people. Three: every scarf is a clean set of even red, white and royal blue bars, each held level in two hands by one person. Four: one more woman with long fair hair stands in place of the man third from the right. Everyone is a generic adult aged 30 to 55 with no facial features visible. Top 40 percent plain dark navy for text. No text, no lettering, no screens, no drinks, no phones, nothing modern.",
+  "references": [
+    "generated/2027-01-01-bg-bar-scarves-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2027-01-01-bg-bar-scarves-v2-ai.jpg",
+  "aspect_ratio": "4:5"
+}
