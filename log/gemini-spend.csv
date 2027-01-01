@@ -116,3 +116,4 @@ date_utc,job,model,status,output,est_usd
 2027-01-01 08:46,2027-01-01-garden-lights-v4b.json,gemini-3.1-flash-image-preview,ok,generated/2027-01-01-bg-garden-lights-v4b-ai.jpg,0.067
 2027-01-01 19:50,2027-01-01-bar-friends.json,gemini-3.1-flash-image-preview,ok,generated/2027-01-01-bg-bar-friends-ai.jpg,0.067
 2027-01-01 19:50,2027-01-01-bar-scarves.json,gemini-3.1-flash-image-preview,ok,generated/2027-01-01-bg-bar-scarves-ai.jpg,0.067
+2027-01-01 19:51,2027-01-01-bar-scarves-v2.json,gemini-3.1-flash-image-preview,ok,generated/2027-01-01-bg-bar-scarves-v2-ai.jpg,0.067
