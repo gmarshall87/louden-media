@@ -1,0 +1,9 @@
+{
+  "prompt": "Edit the attached illustration. Keep the room, bar, pictures, floor, tables, chairs, scarf on the chair, drinks on the near table, and the friends at the near table exactly as they are. Change only this: remove the laughing man at the left-hand table, his drink and the disembodied hand beside him, leaving that table empty with its chairs tucked in. The woman in the blue jumper has shoulder-length auburn hair. The two people standing at the far bar become one man in a navy jacket and one woman in a deep red coat, both turned away, drawn with soft detail instead of black silhouettes. Keep exactly the same flat screen-print illustration style, palette and gentle grain. No green, olive or brown clothing. Nobody's facial features are visible. No text, no lettering, no logos, no badges, no signage, no phones.",
+  "references": [
+    "generated/2027-01-02-bg-every-saturday-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2027-01-02-bg-every-saturday-v2-ai.jpg",
+  "aspect_ratio": "4:5"
+}

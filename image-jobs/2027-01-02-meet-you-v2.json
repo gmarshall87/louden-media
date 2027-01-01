@@ -1,0 +1,9 @@
+{
+  "prompt": "Edit the attached illustration. Keep the building, doorway, stripes, sky, perspective, shadows and style exactly as they are. Change only the people. Remove the man in the red jumper completely, so the whole pale disc on the wall is clear and nothing overlaps it. Remove the man walking in the doorway at the far left. The two men shaking hands are in their thirties and forties: one with short brown hair, one with black hair and a short dark beard, no grey hair. The woman with the scarf stays, waving. The couple at the right stay small in the distance, she with long fair hair, he with dark hair, both about forty, no grey hair. Nobody in front of the disc. The pale disc stays completely blank. Keep exactly the same flat screen-print illustration style, palette and gentle grain. No green, olive or brown clothing. Nobody's facial features are visible. No text, no lettering, no logos, no badges, no signage, no phones.",
+  "references": [
+    "generated/2027-01-02-bg-meet-you-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2027-01-02-bg-meet-you-v2-ai.jpg",
+  "aspect_ratio": "4:5"
+}
