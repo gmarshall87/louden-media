@@ -1,0 +1,9 @@
+{
+  "prompt": "Edit the attached illustration of the outside of a real pub. Keep the building, the blue wall, the stripes, the plain pale disc, the doorway with its warm glow, the sky and the perspective exactly as they are. The pale disc stays completely blank and nobody stands in front of it. Add only people on the tarmac near the open doorway on the left and lower middle: two friends greeting each other with a handshake and a hand on the shoulder, a woman with long dark hair and a striped red, white and blue scarf waving as she walks up, and a couple walking arm in arm towards the door, all in wool coats. Their heads stay below the middle of the disc. Long soft evening shadows on the tarmac. Draw it in exactly the flat screen-print illustration style, palette and gentle grain of the attached image: bold simple shapes, deep navy, royal blue, red, cream and a little warm light. Classic and timeless: plain wool coats, jackets and knitted jumpers in navy, charcoal, royal blue or deep red only, no green, olive or brown clothing, no puffer jackets, no baseball caps, no phones. Everyone is an invented, generic adult, mostly in their thirties and forties, clearly over 30, seen from behind or turned away with no facial features visible. The top 42 percent of the picture is calm, plain, dark and nearly empty, because text goes there. No text, no lettering, no logos, no badges, no signage.",
+  "references": [
+    "generated/2026-12-11-bg-front-angle-disc-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2027-01-02-bg-meet-you-ai.jpg",
+  "aspect_ratio": "4:5"
+}
