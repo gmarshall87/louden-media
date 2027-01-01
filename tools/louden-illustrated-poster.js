@@ -2,10 +2,10 @@
 const {chromium}=require('playwright'),fs=require('fs');const R=process.env.LOUDEN_REPO+'/',OUT=process.argv[2];
 const u=(p,m)=>`data:${m};base64,`+fs.readFileSync(p).toString('base64'),f=p=>u(__dirname+'/node_modules/@fontsource/'+p,'font/woff2');
 const logo=u(R+'tools/logo_crop.png','image/png');
-const J=[['1-cant-miss-it','front-wall-logo','The Louden, Ibrox','CAN’T MISS IT',18],['2-our-kind-of-choir','bar-singing','Inside The Louden','OUR KIND<br>OF CHOIR',0],['3-under-the-lights','garden-lights-v4b','The beer garden','UNDER THE LIGHTS',0],['4-more-than-a-pub','metal-sign-logo','The Louden','MORE THAN A PUB',0]];
+const J=[['1-cant-miss-it','front-wall-logo','The Louden, Ibrox','CAN’T MISS IT',18],['2-follow-follow','bar-scarves-v2','Every generation','FOLLOW<br>FOLLOW',0],['3-under-the-lights','garden-lights-v4b','The beer garden','UNDER THE LIGHTS',0],['4-more-than-a-pub','metal-sign-logo','The Louden','MORE THAN A PUB',0]];
 const html=([n,bg,s,h,off],st)=>`<style>@font-face{font-family:A;src:url(${f('anton/files/anton-latin-400-normal.woff2')})}@font-face{font-family:O;src:url(${f('oswald/files/oswald-latin-500-normal.woff2')})}@font-face{font-family:P;src:url(${f('permanent-marker/files/permanent-marker-latin-400-normal.woff2')})}
 *{margin:0;box-sizing:border-box}body{width:1080px;height:${st?1920:1350}px;overflow:hidden;background:#f3f0e8;position:relative}
-.t{position:absolute;inset:0 0 ${st?340:200}px;overflow:hidden;background:url(${u(R+'generated/'+(bg.includes('v4')?'2027-01-01':'2026-12-31')+'-bg-'+bg+'-ai.jpg','image/jpeg')}) -3px -${off+4}px/1086px auto}
+.t{position:absolute;inset:0 0 ${st?340:200}px;overflow:hidden;background:url(${u(R+'generated/'+(/v4|scarves/.test(bg)?'2027-01-01':'2026-12-31')+'-bg-'+bg+'-ai.jpg','image/jpeg')}) -3px -${off+4}px/1086px auto}
 .g{position:absolute;inset:0;background:linear-gradient(rgba(10,26,66,.6),rgba(10,26,66,.35) 24%,rgba(10,26,66,0) 40%)}
 .str{position:absolute;width:700px;height:190px;left:-430px;top:-55px;transform:rotate(-45deg);background:repeating-linear-gradient(90deg,#2a5fd6 0 40px,#f3f0e8 40px 54px,#c8102e 54px 62px,#f3f0e8 62px 76px)}
 .s{position:absolute;top:32px;width:100%;text-align:center;font:56px P;color:#ff4a5c;transform:rotate(-2.5deg)}
