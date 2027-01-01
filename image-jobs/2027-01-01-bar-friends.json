@@ -1,0 +1,9 @@
+{
+  "prompt": "The attached illustration shows the real pub Bar: blue beams, red ceiling panels with white coving, white tables and red chairs. Draw the same room looking towards a plain royal blue back wall hung with rows of small framed pictures, left as plain pale cream rectangles in dark frames, lit by warm recessed downlights. Large in the foreground, four friends stand in a line with their arms round each other's shoulders, seen from behind from the thighs up: a man in a navy overcoat, a woman with shoulder-length dark hair in a red wool coat, a man in a grey jacket, and a woman with fair hair pinned up in a royal blue coat. The two at the ends each hold one end of a striped scarf high in the air. Beyond them a few small figures stand at the tables, arms round shoulders. The wall screens are out of view. Flat screen-print illustration style, palette and gentle grain of the attached image: deep navy, royal blue, red, white and warm cream. The mood is classic and timeless, like a vintage railway poster that could belong to any decade: plain wool overcoats, simple jackets and knitted jumpers, plain wool scarves in red, white and blue bars. No padded or puffer jackets, hoodies, trainers, sportswear, phones, television screens or anything modern. Everyone is an invented, generic adult aged 30 to 55, a mix of men and women, seen from behind, simple flat shapes, no facial features visible, no badges. No drinks, glasses or bottles. No text, no lettering, no signage anywhere. The top 42 percent of the picture stays calm and dark with little detail, for text.",
+  "references": [
+    "generated/2026-12-11-bg-bar-tables-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2027-01-01-bg-bar-friends-ai.jpg",
+  "aspect_ratio": "4:5"
+}
