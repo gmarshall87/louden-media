@@ -1,0 +1,9 @@
+{
+  "prompt": "Redraw the attached illustration with a younger crowd. Keep the scene, composition, poses, clothes colours, fairy lights, umbrella, roof, tables and flat illustration style exactly as they are; change only the people's apparent age, mainly through hair. They should read as a natural mix of adults mostly in their thirties with some in their forties, and no pensioners at all, a lively group of friends on a night out. In the foreground: the man on the far left keeps short brown hair; the woman in the red coat has a shoulder-length auburn bob instead of silver hair; the woman in the blue padded jacket keeps her dark curly hair; the tall man in the navy coat has a full head of short dark hair and a neat short dark beard instead of a bald head and grey beard; the woman with the scarf keeps her blonde ponytail; the man on the right has short dark hair and no flat cap. In the background group: brown, black, blonde, red and dark blonde hair, upright relaxed posture, a modern bobble hat on one woman; no grey or white hair apart from a touch of grey on one man. Everyone is an invented, generic adult clearly over 30, never teenage or student-looking, seen from behind or turned away, no facial features visible. Nobody in the background holds a drink: hands free, in pockets or round a friend's shoulders, one holding up a phone. No badges, no text, no lettering, no signage, no screens, no Christmas decorations.",
+  "references": [
+    "generated/2026-12-31-bg-garden-lights-v3a-ai.jpg"
+  ],
+  "mode": "illustration",
+  "output": "generated/2027-01-01-bg-garden-lights-v4b-ai.jpg",
+  "aspect_ratio": "4:5"
+}
